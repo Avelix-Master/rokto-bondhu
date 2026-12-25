@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.4/Rokto-Bondhu.apk",
-  "notes": "Admin রিসাইকেল বিন: ডিলিট করা সবকিছু ৩০ দিনের মধ্যে রিস্টোর করা যাবে, জরুরি রক্তের অনুরোধসহ।",
+  "versionCode": 16,
+  "versionName": "2.5",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.5/Rokto-Bondhu.apk",
+  "notes": "ব্যাক করলে একই জায়গায় থাকবেন — স্ক্রল উপরে লাফ দেবে না। Admin-এর সব তালিকায় লাইভ সার্চ।",
   "force": false
 }
