@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.0/Rokto-Bondhu.apk",
-  "notes": "মাঝারি পপআপ, পরে দেখবো বাটন, আপডেট সিস্টেম ঠিক করা হয়েছে।",
+  "versionCode": 22,
+  "versionName": "3.1",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.1/Rokto-Bondhu.apk",
+  "notes": "ইনস্ট্যান্ট আপডেট পপআপ — অ্যাপ খুললেই আসবে\nসাজানো আপডেট লগ, বড় হলে স্ক্রল হবে\nমাঝারি নোটিশ পপআপ ও পরে দেখবো বাটন\nনোটিশের মেয়াদ ইউজার দেখবে না\nAdmin থেকে কাস্টম তারিখ-সময়ে মেয়াদ",
   "force": false
 }
