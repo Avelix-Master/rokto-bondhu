@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.3/Rokto-Bondhu.apk",
-  "notes": "পপআপ নোটিশের নতুন প্রিমিয়াম ডিজাইন\nঅ্যাপ নিয়ন্ত্রণ এখন সত্যিই কাজ করবে — বন্ধ/রক্ষণাবেক্ষণ স্ক্রিনসহ\nনিজে থেকে আবার খোলার সময় সেট করা যাবে\nAdmin নোটিফিকেশন — ব্যাজ, ব্যানার ও নোটিফিকেশন বার",
+  "versionCode": 25,
+  "versionName": "3.4",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.4/Rokto-Bondhu.apk",
+  "notes": "Admin-এর যেকোনো সিদ্ধান্তে এখন কারণ যাবে ইউজারের কাছে\nরেডিমেড কারণ প্রতিটা জায়গায় ভিন্ন ভিন্ন, নিজে লেখাও যাবে\nকারণ হাইলাইট বক্সে ও নোটিফিকেশন বারে দেখা যাবে",
   "force": false
 }
