@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.8/Rokto-Bondhu.apk",
-  "notes": "অটো আপডেট এখন নির্ভরযোগ্য — নতুন সংস্করণ এলেই পপআপ ও নোটিফিকেশন আসবে।",
+  "versionCode": 20,
+  "versionName": "2.9",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.9/Rokto-Bondhu.apk",
+  "notes": "টেস্ট আপডেট — অটো পপআপ পরীক্ষা।",
   "force": false
 }
