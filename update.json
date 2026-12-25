@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.2/Rokto-Bondhu.apk",
-  "notes": "টেস্ট আপডেট — ইনস্ট্যান্ট পপআপ পরীক্ষা\nআপডেট লগ সাজিয়ে এসেছে কিনা দেখুন\nবড় লগ হলে এই বক্সে স্ক্রল হবে\nসব ঠিক থাকলে এখনই আপডেট করুন",
+  "versionCode": 24,
+  "versionName": "3.3",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.3/Rokto-Bondhu.apk",
+  "notes": "পপআপ নোটিশের নতুন প্রিমিয়াম ডিজাইন\nঅ্যাপ নিয়ন্ত্রণ এখন সত্যিই কাজ করবে — বন্ধ/রক্ষণাবেক্ষণ স্ক্রিনসহ\nনিজে থেকে আবার খোলার সময় সেট করা যাবে\nAdmin নোটিফিকেশন — ব্যাজ, ব্যানার ও নোটিফিকেশন বার",
   "force": false
 }
