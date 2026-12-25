@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.2/Rokto-Bondhu.apk",
-  "notes": "ঝরে পড়া ফোঁটা অ্যানিমেশন, লগইন/রেজিস্টার অ্যানিমেশন, প্রফেশনাল Google অ্যাকাউন্ট তালিকা, স্প্ল্যাশ অ্যানিমেশন ও প্রফেশনাল পপআপ।",
+  "versionCode": 14,
+  "versionName": "2.3",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.3/Rokto-Bondhu.apk",
+  "notes": "Admin আপডেট স্ক্রিন সহজ করা হয়েছে, ঝরে পড়া ফোঁটা ও লগইন অ্যানিমেশন, প্রফেশনাল Google অ্যাকাউন্ট তালিকা।",
   "force": false
 }
