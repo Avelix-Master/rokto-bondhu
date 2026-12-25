@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.6/Rokto-Bondhu.apk",
-  "notes": "ডিলিট করা সবকিছু এখন সত্যিই রিসাইকেল বিনে যাবে — নোটিশ ও জরুরি রক্তের অনুরোধসহ।",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v2.7/Rokto-Bondhu.apk",
+  "notes": "নতুন আপডেট! সাজানো নোটিফিকেশন ছবিসহ, সুন্দর সাউন্ড, bold/রঙিন নোটিশ, সাপোর্ট চ্যাট পপআপ।",
   "force": false
 }
