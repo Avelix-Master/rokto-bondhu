@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.4/Rokto-Bondhu.apk",
-  "notes": "Admin-এর যেকোনো সিদ্ধান্তে এখন কারণ যাবে ইউজারের কাছে\nরেডিমেড কারণ প্রতিটা জায়গায় ভিন্ন ভিন্ন, নিজে লেখাও যাবে\nকারণ হাইলাইট বক্সে ও নোটিফিকেশন বারে দেখা যাবে",
+  "versionCode": 26,
+  "versionName": "3.5",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.5/Rokto-Bondhu.apk",
+  "notes": "Admin অ্যাপের crash ঠিক করা হয়েছে\nলেখা সাজানোর এডিটর এখন প্রফেশনাল — কোড দেখা যাবে না\nপ্রতারক সতর্কতা পেজের ডিজাইন ও লেখা স্পষ্ট করা হয়েছে\nরিজেক্ট হলে একই পোস্ট এডিট করে আবার পাঠানো যাবে",
   "force": false
 }
