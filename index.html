@@ -4,62 +4,130 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>রক্তবন্ধু | Rokto Bondhu — রক্ত করি দান, বাঁচাই একটি প্রাণ</title>
-<meta name="description" content="জরুরি মুহূর্তে কাছের রক্তদাতা খুঁজুন রক্তবন্ধু অ্যাপে। রক্ত করি দান, বাঁচাই একটি প্রাণ।">
+<meta name="description" content="জরুরি মুহূর্তে কাছের রক্তদাতা খুঁজুন, ডোনার হোন, প্রতারক থেকে সাবধান থাকুন — রক্তবন্ধু অ্যাপ সম্পূর্ণ ফ্রি।">
 <meta property="og:title" content="রক্তবন্ধু | Rokto Bondhu">
 <meta property="og:description" content="রক্ত করি দান, বাঁচাই একটি প্রাণ — জরুরি মুহূর্তে কাছের রক্তদাতা খুঁজুন।">
 <meta property="og:image" content="cover.png">
+<meta property="og:type" content="website">
 <link rel="icon" href="logo.png">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--red:#c8102e;--deep:#7a0c1d;--dark:#2b0a10;--gold:#e8b64c;--cream:#fff7f2;--ink:#33141a;--muted:#7c5a60}
-body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+:root{--red:#c8102e;--bright:#e5384f;--deep:#7a0c1d;--dark:#24060c;--gold:#e8b64c;--cream:#fff7f2;--ink:#33141a;--muted:#7c5a60;--card:#fff}
+html{scroll-behavior:smooth}
+body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
 a{text-decoration:none}
-.hero{background:linear-gradient(160deg,#8f0f24 0%,var(--red) 55%,#e5384f 100%);color:#fff;text-align:center;padding:44px 20px 56px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:auto -60px -90px auto;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.08)}
-.logo{width:132px;height:132px;border-radius:32px;box-shadow:0 18px 40px rgba(0,0,0,.35);border:3px solid rgba(255,255,255,.85)}
-.hero h1{font-size:2.5rem;margin:18px 0 2px;font-weight:800}
-.hero .en{letter-spacing:3px;font-size:.85rem;text-transform:uppercase;opacity:.85}
-.slogan{font-size:1.25rem;font-weight:700;color:#ffe3a3;margin:14px 0 6px}
-.sub{opacity:.92;max-width:520px;margin:0 auto}
-.dl{display:inline-block;margin-top:26px;background:#fff;color:var(--deep);font-size:1.2rem;font-weight:800;padding:16px 38px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.3);transition:transform .15s}
-.dl:active{transform:scale(.97)}
-.meta{margin-top:14px;font-size:.92rem;opacity:.9}
-.wrap{max-width:880px;margin:0 auto;padding:0 18px}
-.groups{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:-26px auto 8px;position:relative;z-index:2}
-.groups span{background:#fff;border:2px solid #f3c9d0;color:var(--deep);font-weight:800;padding:8px 16px;border-radius:999px;box-shadow:0 6px 16px rgba(122,12,29,.12)}
-section{padding:34px 0 6px}
-h2{font-size:1.55rem;text-align:center;margin-bottom:20px;color:var(--deep)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(122,12,29,.08);border:1px solid #f7e3e6}
-.card .ic{font-size:1.9rem}
-.card h3{margin:8px 0 4px;font-size:1.08rem}
-.card p{color:var(--muted);font-size:.96rem}
-.preview img,.coverimg{width:100%;border-radius:20px;box-shadow:0 12px 32px rgba(122,12,29,.18)}
-.warn{background:linear-gradient(135deg,var(--deep),#a3122a);color:#fff;border-radius:20px;padding:26px 24px;text-align:center}
-.warn .big{font-size:1.3rem;font-weight:800;color:#ffe3a3}
-.steps{background:#fff;border-radius:20px;padding:24px;border:1px solid #f7e3e6;box-shadow:0 8px 24px rgba(122,12,29,.08)}
-.steps ol{margin-left:22px}
-.steps li{margin:10px 0}
-.steps b{color:var(--deep)}
+img{max-width:100%}
+nav{position:sticky;top:0;z-index:50;background:rgba(36,6,12,.92);backdrop-filter:blur(10px);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 18px}
+nav img{width:40px;height:40px;border-radius:11px}
+nav .brand{font-weight:800;font-size:1.12rem}
+nav .links{margin-left:auto;display:flex;gap:16px;font-size:.94rem}
+nav .links a{color:#f3d7dc}
+nav .links a:hover{color:#fff}
+nav .navdl{background:linear-gradient(135deg,var(--red),var(--bright));color:#fff;font-weight:800;padding:8px 18px;border-radius:999px}
+@media(max-width:640px){nav .links a:not(.navdl){display:none}}
+.hero{background:radial-gradient(900px 500px at 85% -10%,rgba(232,182,76,.35),transparent 60%),linear-gradient(155deg,#5d0817 0%,var(--deep) 38%,var(--red) 72%,var(--bright) 100%);color:#fff;position:relative;overflow:hidden}
+.drop{position:absolute;color:rgba(255,255,255,.16);animation:fall linear infinite;pointer-events:none;font-size:22px}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0)}100%{transform:translateY(110vh) rotate(24deg)}}
+.hero-in{max-width:1080px;margin:0 auto;padding:52px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;position:relative;z-index:2}
+@media(max-width:820px){.hero-in{grid-template-columns:1fr;text-align:center;padding-top:36px}}
+.badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 16px;border-radius:999px;font-size:.88rem;font-weight:700}
+.hero h1{font-size:3.1rem;font-weight:900;line-height:1.15;margin:16px 0 4px}
+.hero .en{letter-spacing:4px;text-transform:uppercase;opacity:.85;font-size:.85rem}
+.slogan{font-size:1.45rem;font-weight:800;color:#ffe3a3;margin:16px 0 8px}
+.sub{opacity:.94;max-width:540px}
+@media(max-width:820px){.sub{margin:0 auto}.hero h1{font-size:2.4rem}}
+.dl{display:inline-block;margin-top:26px;background:#fff;color:var(--deep);font-size:1.22rem;font-weight:900;padding:17px 42px;border-radius:999px;box-shadow:0 16px 36px rgba(0,0,0,.35);transition:transform .15s}
+.dl:hover{transform:translateY(-2px) scale(1.02)}
+.meta{margin-top:14px;font-size:.93rem;opacity:.92}
+.stats{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+@media(max-width:820px){.stats{justify-content:center}}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:12px 20px;text-align:center;min-width:104px}
+.stat b{font-size:1.55rem;display:block;color:#ffe3a3;line-height:1.2}
+.stat span{font-size:.86rem;opacity:.92}
+.phone{width:min(300px,80vw);margin:0 auto;background:#16030a;border-radius:44px;padding:12px;box-shadow:0 34px 70px rgba(0,0,0,.5);transform:rotate(2deg);animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:rotate(2deg) translateY(0)}50%{transform:rotate(2deg) translateY(-12px)}}
+.phone img{border-radius:34px;display:block;width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.groups{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:-26px auto 4px;position:relative;z-index:3}
+.groups span{background:#fff;border:2px solid #f3c9d0;color:var(--deep);font-weight:900;padding:9px 18px;border-radius:999px;box-shadow:0 8px 18px rgba(122,12,29,.14);transition:transform .15s}
+.groups span:hover{transform:translateY(-3px);background:var(--red);color:#fff}
+section{padding:52px 0 8px}
+.kicker{text-align:center;color:var(--red);font-weight:800;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
+h2{font-size:1.9rem;text-align:center;margin:6px 0 8px;color:var(--deep);font-weight:900}
+.lead{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border-radius:22px;padding:24px;box-shadow:0 10px 28px rgba(122,12,29,.08);border:1px solid #f7e3e6;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(122,12,29,.16)}
+.card .ic{width:56px;height:56px;border-radius:17px;background:linear-gradient(135deg,#ffe9ec,#ffd3da);display:flex;align-items:center;justify-content:center;font-size:1.7rem}
+.card h3{margin:12px 0 5px;font-size:1.12rem}
+.card p{color:var(--muted);font-size:.97rem}
+.shot{background:linear-gradient(150deg,#fff,#ffeef0);border:1px solid #f7e3e6;border-radius:28px;padding:26px;box-shadow:0 14px 36px rgba(122,12,29,.1)}
+.shot img{width:100%;border-radius:20px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;counter-reset:st}
+.step{background:#fff;border-radius:22px;padding:24px;border:1px solid #f7e3e6;box-shadow:0 10px 28px rgba(122,12,29,.08);position:relative}
+.step::before{counter-increment:st;content:counter(st);position:absolute;top:-16px;left:20px;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--red),var(--bright));color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(200,16,46,.4)}
+.step h3{margin:12px 0 5px}
+.step p{color:var(--muted);font-size:.97rem}
+.warn{background:linear-gradient(135deg,var(--dark),var(--deep) 60%,#a3122a);color:#fff;border-radius:28px;padding:36px 30px;text-align:center;box-shadow:0 18px 42px rgba(122,12,29,.3)}
+.warn .big{font-size:1.55rem;font-weight:900;color:#ffe3a3;margin-bottom:8px}
+.install{background:#fff;border-radius:24px;padding:28px;border:1px solid #f7e3e6;box-shadow:0 10px 28px rgba(122,12,29,.08)}
+.install ol{margin-left:22px}
+.install li{margin:11px 0}
+.install b{color:var(--deep)}
 .note{background:#fff3d6;border:1px solid #f0d48a;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:.95rem}
-.cta{text-align:center;padding:36px 0 8px}
-.cta .dl{background:linear-gradient(135deg,var(--red),#e5384f);color:#fff}
-.fb{display:inline-block;margin-top:16px;background:#1877f2;color:#fff;font-weight:700;padding:12px 28px;border-radius:999px}
-footer{background:var(--dark);color:#e9cdd2;text-align:center;padding:30px 18px;margin-top:44px;font-size:.95rem}
-footer .s{color:#ffe3a3;font-weight:700;font-size:1.05rem}
-@media(max-width:520px){.hero h1{font-size:2.05rem}.dl{width:100%;max-width:360px}}
+.faq details{background:#fff;border:1px solid #f7e3e6;border-radius:18px;padding:18px 22px;margin-bottom:12px;box-shadow:0 6px 18px rgba(122,12,29,.06)}
+.faq summary{font-weight:800;cursor:pointer;color:var(--deep);font-size:1.03rem}
+.faq p{color:var(--muted);margin-top:8px}
+.bigcta{background:radial-gradient(700px 340px at 50% -20%,rgba(232,182,76,.4),transparent 60%),linear-gradient(150deg,var(--deep),var(--red) 70%,var(--bright));color:#fff;border-radius:32px;text-align:center;padding:48px 26px;margin:52px 0 8px;box-shadow:0 22px 50px rgba(122,12,29,.35)}
+.bigcta h2{color:#fff}
+.bigcta .dl{margin-top:20px}
+.fb{display:inline-block;margin-top:16px;background:#1877f2;color:#fff;font-weight:800;padding:13px 30px;border-radius:999px;box-shadow:0 10px 24px rgba(24,119,242,.35)}
+footer{background:var(--dark);color:#e9cdd2;text-align:center;padding:36px 18px;margin-top:56px}
+footer img{width:64px;height:64px;border-radius:18px;margin-bottom:10px}
+footer .s{color:#ffe3a3;font-weight:800;font-size:1.12rem}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.drop,.phone{animation:none}}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <img class="logo" src="logo.png" alt="রক্তবন্ধু লোগো">
-  <h1>রক্তবন্ধু</h1>
-  <div class="en">Rokto Bondhu</div>
-  <p class="slogan">রক্ত করি দান, বাঁচাই একটি প্রাণ</p>
-  <p class="sub">জরুরি মুহূর্তে আপনার কাছের রক্তদাতা খুঁজুন, নিজে ডোনার হয়ে অন্যের জীবন বাঁচান — সব এক অ্যাপে, সম্পূর্ণ ফ্রি।</p>
-  <a class="dl" href="https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.6/Rokto-Bondhu.apk">⬇️ অ্যাপ ডাউনলোড করুন</a>
-  <p class="meta">সর্বশেষ সংস্করণ v3.6 · মাত্র 546 KB · Android</p>
+<nav>
+  <img src="logo.png" alt="রক্তবন্ধু লোগো">
+  <span class="brand">রক্তবন্ধু</span>
+  <div class="links">
+    <a href="#features">ফিচার</a>
+    <a href="#inside">অ্যাপের ভিতরে</a>
+    <a href="#how">কীভাবে ব্যবহার করবেন</a>
+    <a href="#faq">জিজ্ঞাসা</a>
+    <a class="navdl" href="https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.6/Rokto-Bondhu.apk">⬇️ ডাউনলোড</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <span class="drop" style="left:6%;animation-duration:9s">🩸</span>
+  <span class="drop" style="left:16%;animation-duration:13s;animation-delay:2s;font-size:16px">🩸</span>
+  <span class="drop" style="left:48%;animation-duration:11s;animation-delay:4s;font-size:18px">🩸</span>
+  <span class="drop" style="left:78%;animation-duration:10s;animation-delay:1s">🩸</span>
+  <span class="drop" style="left:92%;animation-duration:14s;animation-delay:3s;font-size:15px">🩸</span>
+  <div class="hero-in">
+    <div>
+      <span class="badge">❤️ সম্পূর্ণ ফ্রি · মানবতার সেবায়</span>
+      <h1>রক্তবন্ধু</h1>
+      <div class="en">Rokto Bondhu</div>
+      <p class="slogan">রক্ত করি দান, বাঁচাই একটি প্রাণ</p>
+      <p class="sub">জরুরি মুহূর্তে আপনার কাছের রক্তদাতা খুঁজুন, নিজে ডোনার হয়ে অন্যের জীবন বাঁচান, প্রতারক থেকে সবাইকে সাবধান করুন — সব এক অ্যাপে।</p>
+      <a class="dl" href="https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.6/Rokto-Bondhu.apk">⬇️ অ্যাপ ডাউনলোড করুন</a>
+      <p class="meta">সর্বশেষ সংস্করণ v3.6 · মাত্র 546 KB · Android · লগইন ছাড়াই হোম দেখা যায়</p>
+      <div class="stats">
+        <div class="stat"><b>৬৪</b><span>জেলা</span></div>
+        <div class="stat"><b>৪৯৫</b><span>উপজেলা / থানা</span></div>
+        <div class="stat"><b>৮</b><span>রক্তের গ্রুপ</span></div>
+        <div class="stat"><b>২৪/৭</b><span>জরুরি অনুরোধ</span></div>
+      </div>
+    </div>
+    <div class="phone"><img src="preview.png" alt="রক্তবন্ধু অ্যাপের স্ক্রিন"></div>
+  </div>
 </header>
 
 <div class="wrap">
@@ -68,45 +136,80 @@ footer .s{color:#ffe3a3;font-weight:700;font-size:1.05rem}
     <span>O+</span><span>O−</span><span>AB+</span><span>AB−</span>
   </div>
 
-  <section>
+  <section id="features" class="reveal">
+    <p class="kicker">কেন রক্তবন্ধু</p>
     <h2>অ্যাপে যা যা পাবেন</h2>
+    <p class="lead">রক্তের প্রয়োজনের মুহূর্তে দেরি নয় — কাছের ডোনার, জরুরি অনুরোধ আর নিরাপদ যোগাযোগ এক জায়গায়।</p>
     <div class="grid">
-      <div class="card"><div class="ic">🩸</div><h3>কাছের ডোনার খুঁজুন</h3><p>রক্তের গ্রুপ আর এলাকা অনুযায়ী কাছাকাছি ডোনার দেখুন, কে এখন দিতে পারবেন তাও জানুন।</p></div>
-      <div class="card"><div class="ic">🚨</div><h3>জরুরি রক্তের অনুরোধ</h3><p>হাসপাতাল, গ্রুপ আর ব্যাগের সংখ্যা দিয়ে মুহূর্তেই জরুরি অনুরোধ পাঠান।</p></div>
-      <div class="card"><div class="ic">💬</div><h3>চ্যাট ও অ্যাপ কল</h3><p>ডোনারের সঙ্গে সরাসরি চ্যাট করুন, মোবাইল কলের মতো অ্যাপ কলও আছে। নম্বর গোপন থাকে ডোনার সাড়া না দেওয়া পর্যন্ত।</p></div>
-      <div class="card"><div class="ic">⚠️</div><h3>প্রতারক সতর্কতা</h3><p>প্রতারকদের তথ্য আলাদা সেকশনে হাইলাইট করা থাকে, যাতে কেউ ঠকতে না পারে।</p></div>
-      <div class="card"><div class="ic">🗺️</div><h3>সারা দেশের জেলা-থানা</h3><p>৬৪ জেলা ও সব উপজেলা/থানা সার্চ করা যায়, নিজের এলাকা কাস্টমভাবেও যোগ করা যায়।</p></div>
-      <div class="card"><div class="ic">🔔</div><h3>তাৎক্ষণিক নোটিফিকেশন</h3><p>জরুরি অনুরোধ আর গুরুত্বপূর্ণ ঘোষণা সাথে সাথে ফোনের নোটিফিকেশন বারে পৌঁছে যায়।</p></div>
+      <div class="card"><div class="ic">🩸</div><h3>কাছের ডোনার খুঁজুন</h3><p>রক্তের গ্রুপ আর এলাকা অনুযায়ী কাছাকাছি ডোনার দেখুন, কে এখন দিতে পারবেন, কে অনলাইনে আছেন তাও জানুন।</p></div>
+      <div class="card"><div class="ic">🚨</div><h3>জরুরি রক্তের অনুরোধ</h3><p>হাসপাতাল, গ্রুপ আর ব্যাগের সংখ্যা দিয়ে মুহূর্তেই জরুরি অনুরোধ পাঠান, কাছের ডোনারদের কাছে পৌঁছে যাবে।</p></div>
+      <div class="card"><div class="ic">💬</div><h3>চ্যাট ও অ্যাপ কল</h3><p>ডোনারের সঙ্গে সরাসরি চ্যাট, মোবাইল কলের মতো অ্যাপ কল। ডোনার সাড়া না দেওয়া পর্যন্ত নম্বর গোপন থাকে।</p></div>
+      <div class="card"><div class="ic">⚠️</div><h3>প্রতারক সতর্কতা</h3><p>প্রতারকদের তথ্য আলাদা হাইলাইট সেকশনে থাকে, প্রমাণসহ পোস্ট করা যায় — যাতে কেউ ঠকতে না পারে।</p></div>
+      <div class="card"><div class="ic">🗺️</div><h3>সারা দেশের জেলা-থানা</h3><p>৬৪ জেলা ও ৪৯৫ উপজেলা/থানা সার্চ করা যায়, নিজের এলাকা কাস্টমভাবেও যোগ করা যায়।</p></div>
+      <div class="card"><div class="ic">🔔</div><h3>তাৎক্ষণিক নোটিফিকেশন</h3><p>জরুরি অনুরোধ, ঘোষণা আর আপডেট সাথে সাথে ফোনের নোটিফিকেশন বারে, সুন্দর সাউন্ডসহ।</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3>নিরাপদ ও যাচাই করা</h3><p>ডোনার আবেদন যাচাই হয়ে অনুমোদন পায়, ভুয়া তথ্য আর টাকা চাওয়ার চেষ্টা ধরা পড়ে।</p></div>
+      <div class="card"><div class="ic">🔄</div><h3>অ্যাপের ভিতরেই আপডেট</h3><p>নতুন সংস্করণ এলে অ্যাপ খুললেই আপডেট পপআপ আসবে, ভিতর থেকেই ডাউনলোড হয়ে যাবে।</p></div>
+      <div class="card"><div class="ic">🤲</div><h3>সম্পূর্ণ ফ্রি, সবার জন্য</h3><p>কোনো টাকা নয়, কোনো লুকানো খরচ নয় — রক্তদান মানবতার কাজ, অ্যাপটাও তাই।</p></div>
     </div>
   </section>
 
-  <section class="preview">
-    <h2>অ্যাপের ঝলক</h2>
-    <img src="preview.png" alt="রক্তবন্ধু অ্যাপের প্রিভিউ">
+  <section id="inside" class="reveal">
+    <p class="kicker">ঝলক</p>
+    <h2>অ্যাপের ভিতরে দেখুন</h2>
+    <p class="lead">হোমে ডোনার ও প্রতারক সতর্কতা, সহজ বাংলা ভাষায়, বড় বড় বাটন — যে কেউ ব্যবহার করতে পারবেন।</p>
+    <div class="shot"><img src="preview.png" alt="রক্তবন্ধু অ্যাপের বিভিন্ন স্ক্রিন"></div>
   </section>
 
-  <section>
+  <section id="how" class="reveal">
+    <p class="kicker">ধাপে ধাপে</p>
+    <h2>কীভাবে ব্যবহার করবেন</h2>
+    <p class="lead">ডাউনলোড থেকে রক্ত পাওয়া পর্যন্ত — মাত্র কয়েক মিনিট।</p>
+    <div class="steps">
+      <div class="step"><h3>ডাউনলোড ও ইনস্টল</h3><p>উপরের ডাউনলোড বাটনে চাপ দিন, APK ফাইলটি ইনস্টল করুন। লগইন ছাড়াই হোম ঘুরে দেখতে পারবেন।</p></div>
+      <div class="step"><h3>অ্যাকাউন্ট খুলুন</h3><p>ইমেইল বা Google দিয়ে সহজে রেজিস্টার করুন। নিরাপত্তার জন্য ফোনের নোটিফিকেশন বারে OTP আসবে।</p></div>
+      <div class="step"><h3>ডোনার হতে চাইলে</h3><p>রক্তের গ্রুপ, এলাকা আর কয়েকটা সহজ তথ্য দিন। যাচাই শেষে অনুমোদন পেলেই আপনি ডোনার তালিকায়।</p></div>
+      <div class="step"><h3>রক্ত লাগলে</h3><p>গ্রুপ বেছে কাছের ডোনার দেখুন, অথবা জরুরি অনুরোধ পোস্ট করুন — হাসপাতাল আর ব্যাগের সংখ্যাসহ।</p></div>
+      <div class="step"><h3>চ্যাট / কল করুন</h3><p>ডোনার অনলাইনে থাকলে অ্যাপ কল যাবে, না থাকলে অ্যাপই জানিয়ে দেবে। চ্যাটে সব ঠিক করে নিন।</p></div>
+      <div class="step"><h3>প্রতারক দেখলে</h3><p>কেউ টাকা চাইলে দেবেন না। প্রমাণসহ প্রতারক পোস্ট করুন, সবাই সাবধান হয়ে যাবে।</p></div>
+    </div>
+  </section>
+
+  <section class="reveal">
     <div class="warn">
       <p class="big">⚠️ প্রতারক থেকে সাবধান</p>
       <p>প্রকৃত রক্তদাতা কখনোই টাকার বিনিময়ে রক্তদান করে না। কেউ রক্তের জন্য আগাম টাকা, বিকাশ বা নগদ চাইলে টাকা দেবেন না — অ্যাপে প্রতারক হিসেবে পোস্ট করে সবাইকে সতর্ক করুন।</p>
     </div>
   </section>
 
-  <section>
+  <section id="install" class="reveal">
+    <p class="kicker">সাহায্য</p>
     <h2>ইনস্টল করার নিয়ম</h2>
-    <div class="steps">
+    <div class="install">
       <ol>
         <li>উপরের <b>“অ্যাপ ডাউনলোড করুন”</b> বাটনে চাপ দিয়ে APK ফাইলটি ডাউনলোড করুন।</li>
         <li>ডাউনলোড শেষে ফাইলটিতে চাপ দিন।</li>
         <li>ফোন <b>“অজানা উৎস থেকে ইনস্টল”</b> অনুমতি চাইলে অনুমতি দিয়ে দিন।</li>
         <li>Play Protect সতর্কতা এলে <b>“More details”</b> চেপে তারপর <b>“Install anyway”</b> চাপুন।</li>
-        <li>ইনস্টল শেষে অ্যাপ খুলুন — লগইন ছাড়াই হোম দেখা যাবে, ডোনার হতে বা অনুরোধ করতে লগইন করুন।</li>
+        <li>ইনস্টল শেষে অ্যাপ খুলুন — লগইন ছাড়াই হোম দেখা যাবে।</li>
       </ol>
-      <p class="note">ℹ️ অ্যাপটি Play Store-এর বাইরে থেকে দেওয়া হচ্ছে বলে এই সতর্কতা আসে। ফাইলটি আমাদের অফিসিয়াল GitHub থেকে ডাউনলোড হয়। নতুন সংস্করণ এলে অ্যাপের ভিতরেই আপডেট পপআপ আসবে।</p>
+      <p class="note">ℹ️ অ্যাপটি Play Store-এর বাইরে থেকে দেওয়া হচ্ছে বলে এই সতর্কতা আসে। ফাইলটি আমাদের অফিসিয়াল GitHub থেকে ডাউনলোড হয়। নতুন সংস্করণ এলে অ্যাপের ভিতরেই আপডেট পপআপ আসবে, আবার ওয়েবসাইটে আসতে হবে না।</p>
     </div>
   </section>
 
-  <div class="cta">
+  <section id="faq" class="faq reveal">
+    <p class="kicker">জিজ্ঞাসা</p>
+    <h2>সাধারণ প্রশ্ন</h2>
+    <details><summary>অ্যাপটি কি সত্যিই ফ্রি?</summary><p>হ্যাঁ, সম্পূর্ণ ফ্রি। ডোনার খোঁজা, অনুরোধ করা, চ্যাট-কল — সবই ফ্রি। কেউ টাকা চাইলে সে প্রতারক।</p></details>
+    <details><summary>লগইন ছাড়া কি ব্যবহার করা যাবে?</summary><p>হোম, ডোনার তালিকা আর প্রতারক সতর্কতা লগইন ছাড়াই দেখা যাবে। ডোনার হতে, অনুরোধ করতে বা চ্যাট করতে লগইন লাগবে।</p></details>
+    <details><summary>আমার মোবাইল নম্বর কি সবাই দেখতে পাবে?</summary><p>না। ডোনার নিজে সাড়া না দেওয়া পর্যন্ত নম্বর গোপন থাকে। প্রথমে অ্যাপের চ্যাট/কলেই কথা হবে।</p></details>
+    <details><summary>ডোনার হতে কী কী লাগবে?</summary><p>বয়স ১৮+, ওজন ৫০ কেজি+, সুস্থ থাকলেই আবেদন করা যাবে। মাত্র কয়েকটা সহজ প্রশ্নের উত্তর দিলেই হবে।</p></details>
+    <details><summary>আমার এলাকা খুঁজে না পেলে?</summary><p>৬৪ জেলা ও ৪৯৫ থানা আছেই, তারপরও না পেলে নিজের এলাকার নাম লিখে কাস্টমভাবে যোগ করা যাবে।</p></details>
+    <details><summary>নতুন আপডেট কীভাবে পাব?</summary><p>অ্যাপ খুললেই আপডেট পপআপ আসবে, কী কী বদলেছে তাও দেখাবে। অ্যাপের ভিতর থেকেই আপডেট হয়ে যাবে।</p></details>
+  </section>
+
+  <div class="bigcta reveal">
+    <h2>আজই ডোনার হোন, একটি প্রাণ বাঁচান ❤️</h2>
+    <p>রক্ত করি দান, বাঁচাই একটি প্রাণ</p>
     <a class="dl" href="https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.6/Rokto-Bondhu.apk">⬇️ রক্তবন্ধু v3.6 ডাউনলোড</a>
     <br>
     <a class="fb" href="https://www.facebook.com/profile.php?id=61597767224804" target="_blank" rel="noopener">📘 ফেসবুক পেজে যুক্ত হোন</a>
@@ -114,10 +217,15 @@ footer .s{color:#ffe3a3;font-weight:700;font-size:1.05rem}
 </div>
 
 <footer>
+  <img src="logo.png" alt="রক্তবন্ধু লোগো">
   <p class="s">রক্ত করি দান, বাঁচাই একটি প্রাণ</p>
   <p>রক্তবন্ধু | Rokto Bondhu — মানবতার সেবায়, সম্পূর্ণ ফ্রি।</p>
   <p>প্রকৃত রক্তদাতা কখনোই টাকার বিনিময়ে রক্তদান করে না।</p>
 </footer>
 
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>
