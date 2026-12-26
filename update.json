@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "4.2",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.2/Rokto-Bondhu.apk",
-  "notes": "কবে-কখন লাগবে এখন এক জায়গায়, একসাথে বাছুন\nবাটনে চাপ দিলেই স্পষ্ট বোঝা যাবে\nব্যাজ ছোট ও ঝিলিকসহ শুধু নামের পাশে\nঅনুরোধকারীর সাথে চ্যাট, অ্যাপ কল, মোবাইল ও WhatsApp",
+  "versionCode": 34,
+  "versionName": "4.3",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.3/Rokto-Bondhu.apk",
+  "notes": "যোগাযোগের মোবাইল ও WhatsApp নম্বর আলাদা করে দিন\nজরুরি বার সব জরুরি অনুরোধ ঘুরিয়ে দেখাবে\nবারে চাপ দিলেই জরুরি তালিকা, কাছের সময় আগে\nব্যাজ ছোট, শুধু নামের পাশে",
   "force": false
 }
