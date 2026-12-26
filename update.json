@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "4.0",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.0/Rokto-Bondhu.apk",
-  "notes": "হেডারের উপরে জরুরি রক্তের লাল বার — চাপ দিলেই বিস্তারিত\nজরুরি অনুরোধ সবার উপরে, বাকি সময়ের কাউন্টডাউনসহ\nকবে-কখন রক্ত লাগবে তারিখ-সময় বেছে দিন, সময় শেষে নিজে বন্ধ\nনামের শেষে সোনালি ব্যাজ — চাপ দিলেই কারণ\nপ্রতারক পোস্টে প্রমাণ ভিডিও যোগ করা যাবে",
+  "versionCode": 32,
+  "versionName": "4.1",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.1/Rokto-Bondhu.apk",
+  "notes": "সব পেজে আধুনিক হাইলাইট ডিজাইন\nব্যাজ এখন নামের ঠিক পাশে\nহেডার ও জরুরি বারের লেখা জড়ানো বন্ধ\nআপডেটের পর একই আপডেট পপআপ আর আসবে না",
   "force": false
 }
