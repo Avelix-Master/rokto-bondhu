@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.3/Rokto-Bondhu.apk",
-  "notes": "যোগাযোগের মোবাইল ও WhatsApp নম্বর আলাদা করে দিন\nজরুরি বার সব জরুরি অনুরোধ ঘুরিয়ে দেখাবে\nবারে চাপ দিলেই জরুরি তালিকা, কাছের সময় আগে\nব্যাজ ছোট, শুধু নামের পাশে",
+  "versionCode": 36,
+  "versionName": "4.5",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.5/Rokto-Bondhu.apk",
+  "notes": "ডোনার আবেদন এখন ৫টি ধাপে সাজানো\nলিঙ্গ বাছুন — পুরুষ নাকি মহিলা\nজন্ম তারিখ দিলে বয়স নিজে হিসাব হবে\nহিমোগ্লোবিন জানা থাকলে লিখুন\nশর্তাবলী পড়ে টিক দিয়ে আবেদন পাঠান\nহোম ও প্রোফাইল থেকে ডোনার আমন্ত্রণ পাঠান",
   "force": false
 }
