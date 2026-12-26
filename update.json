@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "4.1",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.1/Rokto-Bondhu.apk",
-  "notes": "সব পেজে আধুনিক হাইলাইট ডিজাইন\nব্যাজ এখন নামের ঠিক পাশে\nহেডার ও জরুরি বারের লেখা জড়ানো বন্ধ\nআপডেটের পর একই আপডেট পপআপ আর আসবে না",
+  "versionCode": 33,
+  "versionName": "4.2",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.2/Rokto-Bondhu.apk",
+  "notes": "কবে-কখন লাগবে এখন এক জায়গায়, একসাথে বাছুন\nবাটনে চাপ দিলেই স্পষ্ট বোঝা যাবে\nব্যাজ ছোট ও ঝিলিকসহ শুধু নামের পাশে\nঅনুরোধকারীর সাথে চ্যাট, অ্যাপ কল, মোবাইল ও WhatsApp",
   "force": false
 }
