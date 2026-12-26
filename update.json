@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.5/Rokto-Bondhu.apk",
-  "notes": "Admin অ্যাপের crash ঠিক করা হয়েছে\nলেখা সাজানোর এডিটর এখন প্রফেশনাল — কোড দেখা যাবে না\nপ্রতারক সতর্কতা পেজের ডিজাইন ও লেখা স্পষ্ট করা হয়েছে\nরিজেক্ট হলে একই পোস্ট এডিট করে আবার পাঠানো যাবে",
+  "versionCode": 27,
+  "versionName": "3.6",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v3.6/Rokto-Bondhu.apk",
+  "notes": "হোম পেজে ডোনার ও প্রতারক সতর্কতার আলাদা সেকশন\nঅ্যাপ কল এখন মোবাইল কলের মতো — রিং, ধরুন/কাটুন, কল হিস্ট্রি\nডোনার অনলাইনে না থাকলে কল যাবে না, কারণ জানিয়ে দেবে\nসবার ডিফল্ট প্রোফাইল ছবি রক্তবন্ধুর লোগো\nআপডেট লগে শুধু User অ্যাপের পরিবর্তন, ছোট সুন্দর লেখায়",
   "force": false
 }
