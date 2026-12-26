@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "4.5",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.5/Rokto-Bondhu.apk",
-  "notes": "ডোনার আবেদন এখন ৫টি ধাপে সাজানো\nলিঙ্গ বাছুন — পুরুষ নাকি মহিলা\nজন্ম তারিখ দিলে বয়স নিজে হিসাব হবে\nহিমোগ্লোবিন জানা থাকলে লিখুন\nশর্তাবলী পড়ে টিক দিয়ে আবেদন পাঠান\nহোম ও প্রোফাইল থেকে ডোনার আমন্ত্রণ পাঠান",
+  "versionCode": 37,
+  "versionName": "4.6",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.6/Rokto-Bondhu.apk",
+  "notes": "ডোনার আবেদন এখন ধাপে ধাপে — ৫টি ধাপ\nজরুরি অনুরোধ ৩ ধাপে — প্রাথমিক, রোগীর তথ্য, নিশ্চিতকরণ\nরোগীর নাম, বয়স, লিঙ্গ ও অবস্থা যোগ করুন\nনিশ্চিতকরণে ১৫ সেকেন্ড কাউন্টডাউন, তারপর অটো ভেরিফাই\nসুন্দর হাইলাইট ডিজাইন সব ফর্মে",
   "force": false
 }
