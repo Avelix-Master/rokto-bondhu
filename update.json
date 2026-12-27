@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.6/Rokto-Bondhu.apk",
-  "notes": "ডোনার আবেদন এখন ধাপে ধাপে — ৫টি ধাপ\nজরুরি অনুরোধ ৩ ধাপে — প্রাথমিক, রোগীর তথ্য, নিশ্চিতকরণ\nরোগীর নাম, বয়স, লিঙ্গ ও অবস্থা যোগ করুন\nনিশ্চিতকরণে ১৫ সেকেন্ড কাউন্টডাউন, তারপর অটো ভেরিফাই\nসুন্দর হাইলাইট ডিজাইন সব ফর্মে",
+  "versionCode": 38,
+  "versionName": "4.7",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.7/Rokto-Bondhu.apk",
+  "notes": "সব কার্ড ও বাটনে নতুন হাইলাইট ডিজাইন\nজরুরি রক্তের বার ও কার্ড আলাদা ঝলকানো লাল-সোনালি\nবাছাই করা ঘর সোনালি রিংয়ে সহজে চোখে পড়বে\nপ্রতারক সতর্কতা গাঢ় লাল কার্ডে",
   "force": false
 }
