@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "5.1",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.1/Rokto-Bondhu.apk",
-  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.1/Rokto-Bondhu.apk",
-  "notes": "হেডার লোগোতে গোল অ্যানিমেশন\nনাম স্লাইড অ্যানিমেশনে আসবে\nছবির অ্যানিমেশন সরানো হয়েছে\nসোশ্যাল পোস্ট এডিট করা যাবে\nডোনেশন বন্ধ পপআপে ঠিক আছে চাপলে হোমে যাবে\nডোনেশনের নম্বর পপআপে দেখাবে",
-  "changelog": "হেডার লোগোতে গোল অ্যানিমেশন\nনাম স্লাইড অ্যানিমেশনে আসবে\nছবির অ্যানিমেশন সরানো হয়েছে\nসোশ্যাল পোস্ট এডিট করা যাবে\nডোনেশন বন্ধ পপআপে ঠিক আছে চাপলে হোমে যাবে\nডোনেশনের নম্বর পপআপে দেখাবে",
+  "versionCode": 43,
+  "versionName": "5.2",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.2/Rokto-Bondhu.apk",
+  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.2/Rokto-Bondhu.apk",
+  "notes": "মেম্বার কার্ড নতুন রক্তবন্ধু ডিজাইনে\nগাঢ় লাল ও হালকা সোনালি — দুই থিম বাছাই\nকার্ডের পেছনও আছে, উল্টে দেখা যাবে\nসামনে+পেছন একসাথে ডাউনলোড\nরঙ মেলানো QR ও ব্যাজ মেডেলিয়ন\nপেছনে সতর্কতা: কেউ টাকা চাইলে দিবেন না",
+  "changelog": "মেম্বার কার্ড নতুন রক্তবন্ধু ডিজাইনে\nগাঢ় লাল ও হালকা সোনালি — দুই থিম বাছাই\nকার্ডের পেছনও আছে, উল্টে দেখা যাবে\nসামনে+পেছন একসাথে ডাউনলোড\nরঙ মেলানো QR ও ব্যাজ মেডেলিয়ন\nপেছনে সতর্কতা: কেউ টাকা চাইলে দিবেন না",
   "force": false
 }
