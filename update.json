@@ -1,7 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.7/Rokto-Bondhu.apk",
-  "notes": "সব কার্ড ও বাটনে নতুন হাইলাইট ডিজাইন\nজরুরি রক্তের বার ও কার্ড আলাদা ঝলকানো লাল-সোনালি\nবাছাই করা ঘর সোনালি রিংয়ে সহজে চোখে পড়বে\nপ্রতারক সতর্কতা গাঢ় লাল কার্ডে",
+  "versionCode": 39,
+  "versionName": "4.8",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.8/Rokto-Bondhu.apk",
+  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.8/Rokto-Bondhu.apk",
+  "notes": "নতুন সুন্দর হোম ডিজাইন\nরক্তের গ্রুপ আগের মতোই\nফর্মের নতুন ডিজাইন\nআরও ভালো ফন্ট, ছবি ও সাউন্ড",
+  "changelog": "নতুন সুন্দর হোম ডিজাইন\nরক্তের গ্রুপ আগের মতোই\nফর্মের নতুন ডিজাইন\nআরও ভালো ফন্ট, ছবি ও সাউন্ড",
   "force": false
 }
