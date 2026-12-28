@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "4.8",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.8/Rokto-Bondhu.apk",
-  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.8/Rokto-Bondhu.apk",
-  "notes": "নতুন সুন্দর হোম ডিজাইন\nরক্তের গ্রুপ আগের মতোই\nফর্মের নতুন ডিজাইন\nআরও ভালো ফন্ট, ছবি ও সাউন্ড",
-  "changelog": "নতুন সুন্দর হোম ডিজাইন\nরক্তের গ্রুপ আগের মতোই\nফর্মের নতুন ডিজাইন\nআরও ভালো ফন্ট, ছবি ও সাউন্ড",
+  "versionCode": 40,
+  "versionName": "4.9",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.9/Rokto-Bondhu.apk",
+  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.9/Rokto-Bondhu.apk",
+  "notes": "দ্রুত সেবা স্লাইড\nডোনার লিস্ট\nসিরিয়াল লিস্ট\nসুন্দর পপআপ\nনতুন সোশ্যাল ফিড (ছবি/ভিডিও পোস্ট, লাইক, কমেন্ট, শেয়ার)",
+  "changelog": "দ্রুত সেবা স্লাইড\nডোনার লিস্ট\nসিরিয়াল লিস্ট\nসুন্দর পপআপ\nনতুন সোশ্যাল ফিড (ছবি/ভিডিও পোস্ট, লাইক, কমেন্ট, শেয়ার)",
   "force": false
 }
