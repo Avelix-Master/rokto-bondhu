@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "4.9",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.9/Rokto-Bondhu.apk",
-  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v4.9/Rokto-Bondhu.apk",
-  "notes": "দ্রুত সেবা স্লাইড\nডোনার লিস্ট\nসিরিয়াল লিস্ট\nসুন্দর পপআপ\nনতুন সোশ্যাল ফিড (ছবি/ভিডিও পোস্ট, লাইক, কমেন্ট, শেয়ার)",
-  "changelog": "দ্রুত সেবা স্লাইড\nডোনার লিস্ট\nসিরিয়াল লিস্ট\nসুন্দর পপআপ\nনতুন সোশ্যাল ফিড (ছবি/ভিডিও পোস্ট, লাইক, কমেন্ট, শেয়ার)",
+  "versionCode": 41,
+  "versionName": "5.0",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.0/Rokto-Bondhu.apk",
+  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.0/Rokto-Bondhu.apk",
+  "notes": "ডোনেশন সহজ দুই ধাপে\nসোশ্যাল ফিডে AI যাচাই\nপ্রোফাইলে সদস্য কার্ড ও QR\nপ্রতারক সতর্কতায় রিয়েক্ট, কমেন্ট, শেয়ার\nনোটিশে See more\nসব জায়গায় লোগো অ্যানিমেশন",
+  "changelog": "ডোনেশন সহজ দুই ধাপে\nসোশ্যাল ফিডে AI যাচাই\nপ্রোফাইলে সদস্য কার্ড ও QR\nপ্রতারক সতর্কতায় রিয়েক্ট, কমেন্ট, শেয়ার\nনোটিশে See more\nসব জায়গায় লোগো অ্যানিমেশন",
   "force": false
 }
