@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
-  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.0/Rokto-Bondhu.apk",
-  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.0/Rokto-Bondhu.apk",
-  "notes": "ডোনেশন সহজ দুই ধাপে\nসোশ্যাল ফিডে AI যাচাই\nপ্রোফাইলে সদস্য কার্ড ও QR\nপ্রতারক সতর্কতায় রিয়েক্ট, কমেন্ট, শেয়ার\nনোটিশে See more\nসব জায়গায় লোগো অ্যানিমেশন",
-  "changelog": "ডোনেশন সহজ দুই ধাপে\nসোশ্যাল ফিডে AI যাচাই\nপ্রোফাইলে সদস্য কার্ড ও QR\nপ্রতারক সতর্কতায় রিয়েক্ট, কমেন্ট, শেয়ার\nনোটিশে See more\nসব জায়গায় লোগো অ্যানিমেশন",
+  "versionCode": 42,
+  "versionName": "5.1",
+  "url": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.1/Rokto-Bondhu.apk",
+  "downloadUrl": "https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.1/Rokto-Bondhu.apk",
+  "notes": "হেডার লোগোতে গোল অ্যানিমেশন\nনাম স্লাইড অ্যানিমেশনে আসবে\nছবির অ্যানিমেশন সরানো হয়েছে\nসোশ্যাল পোস্ট এডিট করা যাবে\nডোনেশন বন্ধ পপআপে ঠিক আছে চাপলে হোমে যাবে\nডোনেশনের নম্বর পপআপে দেখাবে",
+  "changelog": "হেডার লোগোতে গোল অ্যানিমেশন\nনাম স্লাইড অ্যানিমেশনে আসবে\nছবির অ্যানিমেশন সরানো হয়েছে\nসোশ্যাল পোস্ট এডিট করা যাবে\nডোনেশন বন্ধ পপআপে ঠিক আছে চাপলে হোমে যাবে\nডোনেশনের নম্বর পপআপে দেখাবে",
   "force": false
 }
