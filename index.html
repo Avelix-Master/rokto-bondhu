@@ -5,11 +5,11 @@
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:#3d060f;color:#33141a}
 @media(min-width:700px){body{background:radial-gradient(900px 600px at 50% -10%,#8f0f26,#2a040b)}}
-.phone{max-width:430px;margin:0 auto;background:#fff6f1;min-height:100dvh;position:relative;box-shadow:0 0 60px rgba(0,0,0,.5);display:flex;flex-direction:column}
+.phone{max-width:430px;margin:0 auto;background:#fff5f6;min-height:100dvh;position:relative;box-shadow:0 0 60px rgba(0,0,0,.5);display:flex;flex-direction:column}
 main{flex:1;overflow-y:auto;padding:12px 16px 96px;scrollbar-width:none}main::-webkit-scrollbar{display:none}
 .screen{display:none;animation:fade .25s}.screen.on{display:block}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
 /* header — app এর মতো লাল গোল বার */
-.hdr{margin:12px 16px 4px;background:linear-gradient(90deg,#a30d27,#c8102e);border-radius:26px;color:#fff;display:flex;align-items:center;gap:11px;padding:11px 14px;box-shadow:0 8px 22px rgba(163,13,39,.35)}
+.hdr{margin:12px 14px 4px;background:linear-gradient(100deg,#8f0a22,#b30d28 60%,#c40f2e);border:1.6px solid #e8b64c;border-radius:28px;color:#fff;display:flex;align-items:center;gap:11px;padding:11px 14px;box-shadow:0 8px 22px rgba(163,13,39,.35)}
 .hdr .lg{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2.5px solid #e8b64c;flex:none;background:#fff}
 .hdr h1{font-size:17px;line-height:1.25;white-space:nowrap}.hdr p{font-size:12.5px;color:#ffd9a8;white-space:nowrap}
 .hdr .ic{margin-left:auto;display:flex;gap:9px}.hdr .ic button{width:42px;height:42px;border-radius:50%;border:1.6px solid #e8b64c;background:transparent;color:#fff;font-size:19px;cursor:pointer}
@@ -23,7 +23,7 @@ main{flex:1;overflow-y:auto;padding:12px 16px 96px;scrollbar-width:none}main::-w
 .slide .mini{position:absolute;border-radius:50%;background:#c8102e;opacity:.75}
 .dots{display:flex;gap:7px;justify-content:center;margin:12px 0 2px}.dots i{width:9px;height:9px;border-radius:50%;background:#dfa7b0;transition:.3s}.dots i.on{width:30px;border-radius:99px;background:#c8102e}
 /* sponsor */
-.sponsor{margin-top:14px;background:linear-gradient(160deg,#8f0f26,#5d0817);border:1.6px solid #e8b64c;border-radius:24px;color:#fff;padding:18px}
+.sponsor{margin-top:14px;background:linear-gradient(160deg,#7a0c1d,#4d0613);border:1.6px solid #e8b64c;border-radius:24px;color:#fff;padding:18px}
 .sponsor .tag{display:inline-block;background:#e8b64c;color:#5d0817;font-weight:800;font-size:12px;padding:4px 16px;border-radius:999px}
 .sponsor img.lg2{width:40px;height:40px;border-radius:11px;float:right;object-fit:cover}
 .sponsor h3{font-size:19px;margin:12px 0 6px}.sponsor p{color:#ffd9d9;font-size:14px}
@@ -70,7 +70,7 @@ canvas{max-width:100%;border-radius:18px}.designs{display:flex;gap:8px;flex-wrap
 .post{background:#fff;border:1.5px solid #f3dde0;border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 6px 18px rgba(122,12,29,.08)}
 .post .who{display:flex;gap:10px;align-items:center}.post .who img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #e8b64c}
 .post p{margin:10px 0;font-size:14.5px;line-height:1.7;color:#5b2a32}
-.react{display:flex;gap:8px}.react button{flex:1;border:1.6px solid #f3dde0;background:#fff6f1;border-radius:12px;padding:9px;font:inherit;font-weight:700;cursor:pointer;color:#7a0c1d}
+.react{display:flex;gap:8px}.react button{flex:1;border:1.6px solid #f3dde0;background:#fff5f6;border-radius:12px;padding:9px;font:inherit;font-weight:700;cursor:pointer;color:#7a0c1d}
 .goalbar{height:16px;background:#f6d9de;border-radius:99px;overflow:hidden;margin:10px 0}.goalbar i{display:block;height:100%;width:62%;background:linear-gradient(90deg,#e5384f,#a30d27);border-radius:99px}
 .num{font-size:19px;font-weight:900;color:#7a0c1d;letter-spacing:.5px}
 .copybtn{border:1.6px solid #c8102e;color:#a30d27;background:#fff;border-radius:10px;padding:7px 14px;font:inherit;font-weight:800;cursor:pointer}
@@ -85,19 +85,24 @@ canvas{max-width:100%;border-radius:18px}.designs{display:flex;gap:8px;flex-wrap
 .thumbrow{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}.thumbrow::-webkit-scrollbar{display:none}
 .thumb{flex:0 0 74px;text-align:center;cursor:pointer}.thumb canvas{width:74px;height:74px;border-radius:14px;border:3px solid transparent}.thumb.sel canvas{border-color:#e8b64c}.thumb small{font-size:11.5px;font-weight:700;color:#7a0c1d}
 .foot{text-align:center;color:#a97c84;font-size:12.5px;margin:26px 0 4px;line-height:1.8}
+.loginpill{position:absolute;right:16px;bottom:-13px;background:linear-gradient(90deg,#f3d38a,#e8b64c);color:#5d0817;border:0;border-radius:999px;padding:5px 16px;font:inherit;font-weight:800;font-size:12.5px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25)}.hdr{position:relative;margin-bottom:18px}
+/* falling drops like app */
+.fall{position:absolute;top:-20px;width:7px;height:10px;background:#c8102e;border-radius:50% 50% 60% 60%/70% 70% 40% 40%;opacity:.28;animation:fall linear infinite;pointer-events:none;z-index:0}@keyframes fall{to{transform:translateY(105dvh)}}
+.phone{overflow:hidden}main{position:relative;z-index:1}
 </style></head><body>
 <div class="phone">
 <header class="hdr"><img class="lg" src="logo.png" alt="রক্তবন্ধু">
 <div><h1>রক্তবন্ধু - Rokto Bondhu</h1><p>রক্ত করি দান, বাঁচাই একটি প্রাণ</p></div>
-<div class="ic"><button onclick="go('profile')" aria-label="নোটিফিকেশন">🔔</button><button onclick="go('donate')" aria-label="ডোনেশন">💛</button></div></header>
+<div class="ic"><button onclick="go('profile')" aria-label="নোটিফিকেশন">🔔</button><button onclick="go('donate')" aria-label="ডোনেশন">💛</button></div><button class="loginpill" onclick="go('login')">লগইন করুন</button></header>
 <div class="emg">🚨 জরুরি রক্ত লাগলে অনুরোধ করুন — কাছের ডোনার জানতে পারবেন</div>
 
 <main>
 <!-- HOME -->
 <section class="screen on" id="s-home">
+<div id="webNotice" style="display:none;margin-top:14px;background:#fff3d6;border:1.6px solid #e8b64c;border-radius:18px;padding:14px;color:#5d0817"></div>
 <div class="slide" id="slide"></div><div class="dots" id="dots"></div>
 
-<div class="sponsor"><span class="tag">স্পনসর</span><img class="lg2" src="logo.png" alt="">
+<div class="sponsor" id="sponsorCard"><span class="tag">স্পনসর</span><img class="lg2" src="logo.png" alt="">
 <h3>আপনার ব্যবসার বিজ্ঞাপন এখানে</h3>
 <p>রক্তবন্ধুর পাশে দাঁড়ান — আপনার বিজ্ঞাপন হাজারো মানুষের কাছে পৌঁছাবে।</p>
 <button class="goldbtn" onclick="go('ads')">বিজ্ঞাপন দিন</button></div>
@@ -498,4 +503,54 @@ dnChips.innerHTML=[50,100,200,500,1000].map(a=>`<button onclick="dnAmount.value=
 dnMethods.innerHTML=['bKash','Nagad','Rocket'].map(m=>`<button class="${m=='bKash'?'sel':''}" onclick="dnMethod='${m}';document.querySelectorAll('#dnMethods button').forEach(b=>b.classList.remove('sel'));this.classList.add('sel');dnNumber.textContent='${m} নম্বর অ্যাপে দেখুন'">${m}</button>`).join('');
 function sendAd(){const b=encodeURIComponent('নাম: '+adName.value+'\nইমেইল: '+adEmail.value+'\nফোন: '+adPhone.value+'\nবিস্তারিত: '+adDetails.value);
 location.href='mailto:support@roktobondhu.asf.run?subject='+encodeURIComponent('বিজ্ঞাপন দিতে চাই')+'&body='+b}
-</script></body></html>
+</script><script>for(let i=0;i<14;i++){let d=document.createElement("i");d.className="fall";d.style.left=(Math.random()*96)+"%";d.style.animationDuration=(7+Math.random()*7)+"s";d.style.animationDelay=(-Math.random()*10)+"s";document.querySelector(".phone").appendChild(d)}</script>
+<script>
+/* v5.9: Admin app controls this website via Firestore config */
+(function(){
+const FS='https://firestore.googleapis.com/v1/projects/rokto-bondhu-7f98c/databases/(default)/documents/';
+function dec(v){if(!v)return null;
+ if('stringValue'in v)return v.stringValue;
+ if('booleanValue'in v)return v.booleanValue;
+ if('integerValue'in v)return +v.integerValue;
+ if('doubleValue'in v)return v.doubleValue;
+ if('mapValue'in v){const o={};for(const k in v.mapValue.fields||{})o[k]=dec(v.mapValue.fields[k]);return o}
+ if('arrayValue'in v)return (v.arrayValue.values||[]).map(dec);
+ return null}
+function fields(doc){const o={};for(const k in doc.fields||{})o[k]=dec(doc.fields[k]);return o}
+function esc(t){return String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+fetch(FS+'rokto_config/app').then(r=>r.json()).then(doc=>{
+ const cfg=(fields(doc).config)||{};const w=cfg.website||{};
+ const secs=w.sections||{};
+ if(w.enabled===false){document.querySelector('main').innerHTML='<div class="card" style="margin:20px"><h3>ওয়েবসাইট এখন বন্ধ আছে</h3><p>অ্যাপ ব্যবহার করুন।</p></div>';return}
+ // section on/off: hide quick cards, nav targets, guard screens
+ for(const k in secs){if(secs[k]!==false)continue;
+  document.querySelectorAll(`[onclick="go('${k}')"]`).forEach(e=>e.style.display='none');
+  const scr=document.getElementById('s-'+k);if(scr)scr.dataset.off='1';}
+ const oldGo=window.go;
+ window.go=function(s){const scr=document.getElementById('s-'+s);
+  if(scr&&scr.dataset.off){if(window.toast)toast('এই সেকশন এখন বন্ধ আছে');s='home'}
+  oldGo(s)};
+ // sponsor from Admin home sponsor
+ const sp=(cfg.sponsors&&cfg.sponsors.home)||cfg.sponsor||{};
+ const card=document.getElementById('sponsorCard');
+ if(card){if(w.sponsorOn===false||sp.enabled===false)card.style.display='none';
+  else{if(sp.title)card.querySelector('h3').textContent=sp.title;
+   if(sp.body)card.querySelector('p').textContent=sp.body;
+   if(sp.image&&/^https?:/.test(sp.image))card.querySelector('img.lg2').src=sp.image;
+   if(sp.link)card.onclick=()=>window.open(sp.link,'_blank');}}
+ // notice
+ if(w.noticeOn!==false&&(w.noticeTitle||w.noticeBody)){
+  const n=document.getElementById('webNotice');n.style.display='block';
+  n.innerHTML='<b>'+esc(w.noticeTitle)+'</b>'+(w.noticeBody?'<p style="margin:6px 0 0">'+esc(w.noticeBody)+'</p>':'');}
+ // slides on/off + Admin slides
+ if(w.slideOn===false){slide.style.display='none';dots.style.display='none'}
+ else fetch(FS+'rokto_slides?pageSize=20').then(r=>r.json()).then(d=>{
+  const rows=(d.documents||[]).map(fields).filter(x=>x.title||x.body)
+   .sort((a,b)=>(a.order||0)-(b.order||0));
+  if(!rows.length)return;
+  SLIDES.length=0;rows.forEach(x=>SLIDES.push([x.tag||'রক্তবন্ধু',x.title||'',x.body||'']));
+  si=0;showSlide();}).catch(()=>{});
+}).catch(()=>{});
+})();
+</script>
+</body></html>
