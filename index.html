@@ -1,89 +1,263 @@
-<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>রক্তবন্ধু - Rokto Bondhu — রক্ত করি দান, বাঁচাই একটি প্রাণ</title>
 <meta name="description" content="জরুরি মুহূর্তে কাছের রক্তদাতা খুঁজুন। প্রকৃত রক্তদাতা কখনোই টাকার বিনিময়ে রক্তদান করে না।">
 <link rel="icon" href="logo.png"><style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:#fff7f2;color:#33141a;line-height:1.65}
-header{position:sticky;top:0;z-index:9;background:linear-gradient(90deg,#7a0c1d,#c8102e);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 18px}
-header img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #e8b64c}header b{font-size:1.15rem}header small{display:block;color:#ffd9a8}
-nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}nav a{color:#ffe9ec;font-size:.95rem}
-.wrap{max-width:1040px;margin:auto;padding:24px 18px}h2{color:#7a0c1d;margin:28px 0 12px}
-.hero{background:linear-gradient(155deg,#5d0817,#c8102e);color:#fff;text-align:center;padding:54px 18px}.hero h1{font-size:2.6rem}.hero p{color:#ffd9a8;font-size:1.2rem}
-.btn{display:inline-block;background:#e8b64c;color:#5d0817;font-weight:800;padding:13px 28px;border-radius:999px;margin:14px 6px 0;text-decoration:none}
-.btn.red{background:#c8102e;color:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.tile{background:linear-gradient(160deg,#8f0f26,#5d0817);color:#fff;border-radius:20px;padding:20px;text-align:center;cursor:pointer;border:3px solid transparent}
-.tile.sel{border-color:#e8b64c}.tile .g{font-size:2rem;font-weight:900}.tile .c{background:#fff;color:#7a0c1d;border-radius:999px;padding:2px 12px;font-weight:700}
-.card{background:#fff;border-radius:20px;padding:22px;box-shadow:0 6px 24px rgba(122,12,29,.08);margin:14px 0}
-.warn{background:#fff3d6;border:2px solid #e8b64c;border-radius:16px;padding:16px;font-weight:700}
-select,input,textarea{width:100%;padding:12px;border:1.5px solid #e5c4ca;border-radius:12px;margin:6px 0 12px;font:inherit}
-footer{background:#24060c;color:#f3d7dc;text-align:center;padding:30px 18px;margin-top:40px}
-canvas{max-width:100%;border-radius:16px}.designs{display:flex;gap:10px;flex-wrap:wrap}.designs button{padding:10px 16px;border-radius:999px;border:2px solid #c8102e;background:#fff;cursor:pointer;font:inherit}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:#3d060f;color:#33141a}
+@media(min-width:700px){body{background:radial-gradient(900px 600px at 50% -10%,#8f0f26,#2a040b)}}
+.phone{max-width:430px;margin:0 auto;background:#fff6f1;min-height:100dvh;position:relative;box-shadow:0 0 60px rgba(0,0,0,.5);display:flex;flex-direction:column}
+main{flex:1;overflow-y:auto;padding:12px 16px 96px;scrollbar-width:none}main::-webkit-scrollbar{display:none}
+.screen{display:none;animation:fade .25s}.screen.on{display:block}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+/* header — app এর মতো লাল গোল বার */
+.hdr{margin:12px 16px 4px;background:linear-gradient(90deg,#a30d27,#c8102e);border-radius:26px;color:#fff;display:flex;align-items:center;gap:11px;padding:11px 14px;box-shadow:0 8px 22px rgba(163,13,39,.35)}
+.hdr .lg{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2.5px solid #e8b64c;flex:none;background:#fff}
+.hdr h1{font-size:17px;line-height:1.25;white-space:nowrap}.hdr p{font-size:12.5px;color:#ffd9a8;white-space:nowrap}
+.hdr .ic{margin-left:auto;display:flex;gap:9px}.hdr .ic button{width:42px;height:42px;border-radius:50%;border:1.6px solid #e8b64c;background:transparent;color:#fff;font-size:19px;cursor:pointer}
+.emg{margin:10px 16px 0;background:linear-gradient(90deg,#5d0817,#8f0f26);color:#ffd9a8;border:1.5px solid #e8b64c;border-radius:16px;padding:9px 14px;font-size:13.5px;font-weight:700;display:flex;gap:8px;align-items:center}
+/* slide */
+.slide{margin-top:14px;border-radius:22px;overflow:hidden;position:relative;background:linear-gradient(120deg,#fff,#f6d9de);min-height:150px;padding:18px;box-shadow:0 6px 20px rgba(122,12,29,.10)}
+.slide .tag{display:inline-block;background:#f3d38a;color:#5d0817;font-weight:800;font-size:12px;padding:4px 14px;border-radius:999px}
+.slide h3{color:#7a0c1d;font-size:21px;margin:10px 0 6px;max-width:72%}
+.slide p{color:#8a3b46;font-size:14px;max-width:70%}
+.slide .drop{position:absolute;right:22px;top:26px;width:74px;filter:drop-shadow(0 10px 14px rgba(200,16,46,.4))}
+.slide .mini{position:absolute;border-radius:50%;background:#c8102e;opacity:.75}
+.dots{display:flex;gap:7px;justify-content:center;margin:12px 0 2px}.dots i{width:9px;height:9px;border-radius:50%;background:#dfa7b0;transition:.3s}.dots i.on{width:30px;border-radius:99px;background:#c8102e}
+/* sponsor */
+.sponsor{margin-top:14px;background:linear-gradient(160deg,#8f0f26,#5d0817);border:1.6px solid #e8b64c;border-radius:24px;color:#fff;padding:18px}
+.sponsor .tag{display:inline-block;background:#e8b64c;color:#5d0817;font-weight:800;font-size:12px;padding:4px 16px;border-radius:999px}
+.sponsor img.lg2{width:40px;height:40px;border-radius:11px;float:right;object-fit:cover}
+.sponsor h3{font-size:19px;margin:12px 0 6px}.sponsor p{color:#ffd9d9;font-size:14px}
+.goldbtn{display:block;width:100%;margin-top:16px;background:linear-gradient(90deg,#f3d38a,#e8b64c);color:#5d0817;border:0;border-radius:16px;padding:15px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-align:center;text-decoration:none}
+.redbtn{display:block;width:100%;margin-top:14px;background:linear-gradient(90deg,#c8102e,#8f0f26);color:#fff;border:0;border-radius:16px;padding:15px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;text-align:center;text-decoration:none}
+/* tiles */
+.sec{display:flex;align-items:center;margin:22px 0 12px}.sec h2{font-size:19px;color:#33141a}.sec a{margin-left:auto;color:#c8102e;font-weight:700;text-decoration:none;font-size:14px;cursor:pointer}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.tile{background:linear-gradient(165deg,#7a0c1d,#4d0613);border-radius:20px;padding:13px 4px 11px;text-align:center;cursor:pointer;border:2.5px solid transparent;position:relative;color:#fff}
+.tile.sel{border-color:#e8b64c}.tile .dwrap{position:relative;width:44px;margin:0 auto}
+.tile .sign{position:absolute;top:-3px;right:-9px;width:19px;height:19px;border-radius:50%;background:#f3d38a;color:#5d0817;font-size:13px;font-weight:900;line-height:19px;border:1.6px solid #fff}
+.tile .cnt{display:inline-block;margin-top:8px;background:#fff;color:#7a0c1d;font-weight:800;font-size:12.5px;padding:2px 11px;border-radius:999px}
+/* quick service */
+.quick{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}.quick::-webkit-scrollbar{display:none}
+.qcard{flex:0 0 104px;background:#fff;border-radius:20px;padding:15px 8px;text-align:center;box-shadow:0 6px 18px rgba(122,12,29,.09);cursor:pointer;border:1.5px solid #f3dde0}
+.qcard .qi{width:46px;height:46px;margin:0 auto 8px;border-radius:15px;background:linear-gradient(150deg,#c8102e,#7a0c1d);color:#fff;font-size:22px;line-height:46px}
+.qcard b{font-size:13.5px;color:#5d0817}
+.card{background:#fff;border-radius:20px;padding:18px;box-shadow:0 6px 20px rgba(122,12,29,.08);margin:12px 0;border:1.5px solid #f3dde0}
+.card h3{color:#7a0c1d;margin-bottom:8px;font-size:17px}.card p,.card li{font-size:14.5px;color:#5b2a32;line-height:1.7}
+.warn{background:#fff3d6;border:1.8px solid #e8b64c;border-radius:16px;padding:14px;font-weight:700;font-size:14.5px;margin-top:14px}
+select,input,textarea{width:100%;padding:13px;border:1.6px solid #e5c4ca;border-radius:14px;margin:6px 0 12px;font:inherit;background:#fff}
+label{font-weight:700;font-size:14px;color:#7a0c1d}
+canvas{max-width:100%;border-radius:18px}.designs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.designs button{padding:8px 14px;border-radius:999px;border:2px solid #c8102e;background:#fff;cursor:pointer;font:inherit;font-size:13.5px}
+.designs button.sel{background:#c8102e;color:#fff}
+/* bottom nav — app এর মতো */
+.bnav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;background:#fff;border-top:1.5px solid #f3dde0;display:flex;align-items:flex-end;padding:7px 6px calc(8px + env(safe-area-inset-bottom));z-index:20}
+.bnav button{flex:1;background:none;border:0;font:inherit;cursor:pointer;color:#8a6a70;font-size:12px;font-weight:700;padding:2px 0}
+.bnav button .bi{display:block;font-size:21px;line-height:1.25}
+.bnav button.on{color:#c8102e}.bnav button.on::after{content:"";display:block;width:34px;height:4px;border-radius:99px;background:#e8b64c;margin:3px auto 0}
+.bnav .plus{flex:1;text-align:center}.bnav .plus span{display:flex;width:58px;height:58px;margin:-26px auto 2px;border-radius:50%;background:linear-gradient(160deg,#e5384f,#a30d27);color:#fff;font-size:32px;align-items:center;justify-content:center;border:3px solid #e8b64c;box-shadow:0 8px 20px rgba(163,13,39,.45);cursor:pointer}
+.bnav .plus b{font-size:12px;color:#5b2a32}
+.chatbox{background:#fff;border-radius:20px;padding:16px;border:1.5px solid #f3dde0}
+.bubble{background:#fdeef0;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;margin:8px 0;max-width:88%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chips button{border:1.6px solid #c8102e;color:#a30d27;background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}
+.foot{text-align:center;color:#a97c84;font-size:12.5px;margin:26px 0 4px;line-height:1.8}
 </style></head><body>
-<header><img src="logo.png" alt="রক্তবন্ধু"><div><b>রক্তবন্ধু - Rokto Bondhu</b><small>রক্ত করি দান, বাঁচাই একটি প্রাণ</small></div>
-<nav><a href="#home">হোম</a><a href="#donors">ডোনার খুঁজুন</a><a href="#learn">জানুন</a><a href="#about">আমাদের সম্পর্কে</a><a href="#photocard">ফটোকার্ড</a><a href="#ads">বিজ্ঞাপন দিন</a><a href="#download">ডাউনলোড</a></nav></header>
+<div class="phone">
+<header class="hdr"><img class="lg" src="logo.png" alt="রক্তবন্ধু">
+<div><h1>রক্তবন্ধু - Rokto Bondhu</h1><p>রক্ত করি দান, বাঁচাই একটি প্রাণ</p></div>
+<div class="ic"><button onclick="go('profile')" aria-label="নোটিফিকেশন">🔔</button><button onclick="go('donate')" aria-label="ডোনেশন">💛</button></div></header>
+<div class="emg">🚨 জরুরি রক্ত লাগলে অনুরোধ করুন — কাছের ডোনার জানতে পারবেন</div>
 
-<section class="hero" id="home"><h1>রক্ত করি দান,<br>বাঁচাই একটি প্রাণ</h1><p>জরুরি মুহূর্তে কাছের রক্তদাতা খুঁজুন — সম্পূর্ণ ফ্রি</p>
-<a class="btn" href="#donors">ডোনার খুঁজুন</a><a class="btn" href="#download">অ্যাপ ডাউনলোড</a></section>
+<main>
+<!-- HOME -->
+<section class="screen on" id="s-home">
+<div class="slide" id="slide"></div><div class="dots" id="dots"></div>
 
-<div class="wrap">
-<div class="warn">⚠️ প্রতারক থেকে সাবধান — প্রকৃত রক্তদাতা কখনোই টাকার বিনিময়ে রক্তদান করে না। কেউ টাকা চাইলে দিবেন না।</div>
+<div class="sponsor"><span class="tag">স্পনসর</span><img class="lg2" src="logo.png" alt="">
+<h3>আপনার ব্যবসার বিজ্ঞাপন এখানে</h3>
+<p>রক্তবন্ধুর পাশে দাঁড়ান — আপনার বিজ্ঞাপন হাজারো মানুষের কাছে পৌঁছাবে।</p>
+<button class="goldbtn" onclick="go('ads')">বিজ্ঞাপন দিন</button></div>
 
-<h2 id="donors">রক্তের গ্রুপ বাছুন</h2><div class="grid" id="tiles"></div>
-<div class="card"><label>জেলা বাছুন</label><select id="district"></select><div id="result" style="font-size:1.15rem;font-weight:700"></div>
-<p>ডোনারের নম্বর অ্যাপে পাবেন — সরাসরি কল ও WhatsApp।</p><a class="btn red" href="#download">অ্যাপে ডোনার দেখুন</a></div>
+<div class="sec"><h2>রক্তের গ্রুপ বাছুন</h2><a onclick="go('donor')">সব ডোনার &gt;</a></div>
+<div class="tiles" id="tiles"></div>
 
-<h2 id="learn">জানুন</h2>
-<div class="card"><b>কীভাবে রক্ত খুঁজবেন — সহজ ৩ ধাপ</b><ol><li>রক্তের গ্রুপ ও জেলা বাছুন</li><li>অ্যাপে ডোনারকে সরাসরি কল করুন</li><li>না পেলে জরুরি অনুরোধ পোস্ট করুন</li></ol></div>
-<div class="card"><b>কে রক্ত দিতে পারবেন</b><p>বয়স ১৮–৬০, ওজন কমপক্ষে ৪৫ কেজি, শেষ দানের পর কমপক্ষে ৩ মাস। গর্ভবতী মহিলারা ও সংক্রামক রোগে আক্রান্তরা দিতে পারবেন না।</p></div>
-<div class="card"><b>রক্ত দেওয়ার পর ডোনারের করণীয়</b><p>কিছুক্ষণ বিশ্রাম, পানি ও খাবার খাওয়া, ভারী কাজ এড়ানো, অসুস্থ লাগলে হাসপাতালে জানানো।</p>
-<b>যারা রক্ত নেবেন, তাদের করণীয়</b><p>ডোনারকে সম্মান করা, যাতায়াতের ব্যবস্থা, খাবার-পানি দেওয়া, বাসায় পৌঁছালেন কিনা খোঁজ নেওয়া, ধন্যবাদ জানানো। টাকার কথা কখনোই নয়।</p></div>
-<div class="card"><b>রক্তদানের উপকারিতা</b><p>এক ব্যাগে একাধিক প্রাণ বাঁচে, বিনামূল্যে স্বাস্থ্য পরীক্ষা হয়, নতুন রক্তকণিকা তৈরি হয়, মানসিক প্রশান্তি মেলে।</p></div>
-
-<h2 id="about">আমাদের সম্পর্কে</h2>
-<div class="card"><p>জরুরি মুহূর্তে রক্ত খুঁজতে গিয়ে মানুষ যেন অসহায় না হয় — এই ভাবনা থেকেই রক্তবন্ধুর শুরু। আমরা চাই প্রতিটি জেলায় প্রস্তুত ডোনার থাকুক, আর কেউ যেন রক্তের নামে প্রতারণার শিকার না হয়।</p>
-<p><b>আমাদের অঙ্গীকার:</b> রক্ত সম্পূর্ণ ফ্রি, কোনো টাকার লেনদেন নয়।</p><p>যোগাযোগ: support@roktobondhu.asf.run</p></div>
-
-<h2 id="photocard">ফটোকার্ড বানান</h2>
-<div class="card"><input id="pcName" placeholder="আপনার নাম"><select id="pcGroup"><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select>
-<input id="pcCount" type="number" placeholder="কতবার রক্ত দিয়েছেন"><div class="designs" id="designs"></div>
-<canvas id="pc" width="900" height="900"></canvas><br><button class="btn red" onclick="drawPC()">কার্ড বানান</button>
-<a class="btn" id="pcDl" download="rokto-bondhu-photocard.png">ডাউনলোড</a></div>
-
-<h2 id="ads">বিজ্ঞাপন দিন</h2>
-<div class="card"><p>আপনার ব্যবসার বিজ্ঞাপন রক্তবন্ধুতে দিন — অ্যাপের খরচ চালাতে সাহায্য করুন।</p>
-<input id="adName" placeholder="নাম / ব্যবসার নাম"><input id="adEmail" placeholder="ইমেইল"><input id="adPhone" placeholder="ফোন নম্বর">
-<textarea id="adDetails" placeholder="কী বিজ্ঞাপন দিতে চান, বিস্তারিত লিখুন"></textarea>
-<button class="btn red" onclick="sendAd()">পাঠান</button></div>
-
-<h2 id="download">অ্যাপ ডাউনলোড</h2>
-<div class="card" style="text-align:center"><img src="logo.png" style="width:110px;height:110px;border-radius:50%;object-fit:cover">
-<p><b>রক্তবন্ধু - Rokto Bondhu</b> অ্যাপ সম্পূর্ণ ফ্রি।</p>
-<a class="btn red" href="https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.8/Rokto-Bondhu.apk">অ্যাপ ডাউনলোড করুন</a>
-<p>ইনস্টলের সময় সতর্কতা এলে: More details → Install anyway</p></div>
+<div class="sec"><h2>দ্রুত সেবা</h2></div>
+<div class="quick">
+<div class="qcard" onclick="go('chat')"><div class="qi">🤖</div><b>AI সহকারী</b></div>
+<div class="qcard" onclick="go('donor')"><div class="qi">🩸</div><b>ডোনার লিস্ট</b></div>
+<div class="qcard" onclick="go('learn')"><div class="qi">⚠️</div><b>প্রতারক তালিকা</b></div>
+<div class="qcard" onclick="go('photocard')"><div class="qi">🖼️</div><b>ফটোকার্ড</b></div>
+<div class="qcard" onclick="go('learn')"><div class="qi">📚</div><b>জানুন</b></div>
+<div class="qcard" onclick="go('about')"><div class="qi">❤️</div><b>আমাদের সম্পর্কে</b></div>
+<div class="qcard" onclick="go('download')"><div class="qi">📱</div><b>অ্যাপ ডাউনলোড</b></div>
 </div>
-<footer>রক্তবন্ধু - Rokto Bondhu<br>রক্ত করি দান, বাঁচাই একটি প্রাণ<br>support@roktobondhu.asf.run</footer>
+
+<div class="warn">⚠️ প্রতারক থেকে সাবধান — প্রকৃত রক্তদাতা কখনোই টাকার বিনিময়ে রক্তদান করে না। কেউ টাকা চাইলে দিবেন না।</div>
+<p class="foot">রক্তবন্ধু - Rokto Bondhu<br>support@roktobondhu.asf.run</p>
+</section>
+
+<!-- DONOR -->
+<section class="screen" id="s-donor">
+<div class="sec"><h2>ডোনার খুঁজুন</h2></div>
+<div class="tiles" id="tiles2"></div>
+<div class="card"><label>জেলা বাছুন</label><select id="district"></select>
+<p id="result" style="font-size:16px;font-weight:800;color:#7a0c1d"></p>
+<p>ডোনারের নম্বর অ্যাপে পাবেন — সরাসরি কল ও WhatsApp, লগইন ছাড়াই।</p>
+<button class="redbtn" onclick="go('download')">অ্যাপে ডোনার দেখুন</button></div>
+</section>
+
+<!-- REQUEST -->
+<section class="screen" id="s-request">
+<div class="sec"><h2>জরুরি অনুরোধ</h2></div>
+<div class="card"><p>রোগীর জন্য রক্ত লাগলে অ্যাপে অনুরোধ পোস্ট করুন — কাছের ডোনাররা সঙ্গে সঙ্গে জানতে পারবেন।</p>
+<label>রক্তের গ্রুপ</label><select id="rqGroup"><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select>
+<label>জেলা</label><select id="rqDistrict"></select>
+<button class="redbtn" onclick="go('download')">অ্যাপে অনুরোধ করুন</button></div>
+<div class="warn">⚠️ কেউ রক্তের জন্য আগাম টাকা চাইলে টাকা দেবেন না, অ্যাপে রিপোর্ট করুন।</div>
+</section>
+
+<!-- CHAT / AI -->
+<section class="screen" id="s-chat">
+<div class="sec"><h2>AI সহকারী</h2></div>
+<div class="chatbox"><div class="bubble">আসসালামু আলাইকুম! আমি রক্তবন্ধু AI সহকারী। রক্ত খোঁজা, ডোনার হওয়া বা অ্যাপ নিয়ে যেকোনো প্রশ্ন করুন।</div>
+<div id="chatAns"></div>
+<div class="chips">
+<button onclick="ask('রক্ত কীভাবে খুঁজব?')">রক্ত কীভাবে খুঁজব?</button>
+<button onclick="ask('কে রক্ত দিতে পারবেন?')">কে রক্ত দিতে পারবেন?</button>
+<button onclick="ask('প্রতারক থেকে বাঁচব কীভাবে?')">প্রতারক থেকে বাঁচব কীভাবে?</button>
+</div>
+<button class="redbtn" onclick="go('download')">অ্যাপে AI সহকারী ব্যবহার করুন</button></div>
+</section>
+
+<!-- PROFILE -->
+<section class="screen" id="s-profile">
+<div class="sec"><h2>প্রোফাইল</h2></div>
+<div class="card" style="text-align:center"><img src="logo.png" style="width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #e8b64c">
+<h3>রক্তবন্ধু - Rokto Bondhu</h3><p>মেম্বার কার্ড, ব্যাজ আর নিজের তথ্য অ্যাপে পাবেন।</p>
+<button class="redbtn" onclick="go('download')">অ্যাপ ডাউনলোড করুন</button></div>
+<div class="card"><h3>যোগাযোগ</h3><p>support@roktobondhu.asf.run</p></div>
+</section>
+
+<!-- LEARN -->
+<section class="screen" id="s-learn">
+<div class="sec"><h2>জানুন</h2></div>
+<div class="card"><h3>কীভাবে রক্ত খুঁজবেন — সহজ ৩ ধাপ</h3><ol style="padding-left:20px"><li>রক্তের গ্রুপ ও জেলা বাছুন</li><li>অ্যাপে ডোনারকে সরাসরি কল করুন</li><li>না পেলে জরুরি অনুরোধ পোস্ট করুন</li></ol></div>
+<div class="card"><h3>কে রক্ত দিতে পারবেন</h3><p>বয়স ১৮–৬০, ওজন কমপক্ষে ৪৫ কেজি, শেষ দানের পর কমপক্ষে ৩ মাস। গর্ভবতী মহিলারা ও সংক্রামক রোগে আক্রান্তরা দিতে পারবেন না।</p></div>
+<div class="card"><h3>রক্ত দেওয়ার পর ডোনারের করণীয়</h3><p>কিছুক্ষণ বিশ্রাম, পানি ও খাবার খাওয়া, ভারী কাজ এড়ানো, অসুস্থ লাগলে হাসপাতালে জানানো।</p>
+<h3 style="margin-top:14px">যারা রক্ত নেবেন, তাদের করণীয়</h3><p>ডোনারকে সম্মান করা, যাতায়াতের ব্যবস্থা, খাবার-পানি দেওয়া, বাসায় পৌঁছালেন কিনা খোঁজ নেওয়া, ধন্যবাদ জানানো। টাকার কথা কখনোই নয়।</p></div>
+<div class="card"><h3>রক্তদানের উপকারিতা</h3><p>এক ব্যাগে একাধিক প্রাণ বাঁচে, বিনামূল্যে স্বাস্থ্য পরীক্ষা হয়, নতুন রক্তকণিকা তৈরি হয়, মানসিক প্রশান্তি মেলে।</p></div>
+</section>
+
+<!-- ABOUT -->
+<section class="screen" id="s-about">
+<div class="sec"><h2>আমাদের সম্পর্কে</h2></div>
+<div class="card" style="text-align:center"><img src="logo.png" style="width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #e8b64c">
+<h3>রক্তবন্ধু - Rokto Bondhu</h3><p>রক্ত করি দান, বাঁচাই একটি প্রাণ</p></div>
+<div class="card"><p>জরুরি মুহূর্তে রক্ত খুঁজতে গিয়ে মানুষ যেন অসহায় না হয় — এই ভাবনা থেকেই রক্তবন্ধুর শুরু। আমরা চাই প্রতিটি জেলায় প্রস্তুত ডোনার থাকুক, আর কেউ যেন রক্তের নামে প্রতারণার শিকার না হয়।</p>
+<p><b>আমাদের অঙ্গীকার:</b> রক্ত সম্পূর্ণ ফ্রি, কোনো টাকার লেনদেন নয়।</p><p>যোগাযোগ: support@roktobondhu.asf.run</p>
+<button class="goldbtn" onclick="go('ads')">বিজ্ঞাপন দিন</button></div>
+</section>
+
+<!-- PHOTOCARD -->
+<section class="screen" id="s-photocard">
+<div class="sec"><h2>ফটোকার্ড বানান</h2></div>
+<div class="card"><label>আপনার নাম</label><input id="pcName" placeholder="নাম লিখুন">
+<label>রক্তের গ্রুপ</label><select id="pcGroup"><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select>
+<label>কতবার রক্ত দিয়েছেন</label><input id="pcCount" type="number" placeholder="যেমন: ৫">
+<div class="designs" id="designs"></div>
+<canvas id="pc" width="900" height="900"></canvas>
+<button class="redbtn" onclick="drawPC()">কার্ড বানান</button>
+<a class="goldbtn" id="pcDl" download="rokto-bondhu-photocard.png">ডাউনলোড</a></div>
+</section>
+
+<!-- ADS -->
+<section class="screen" id="s-ads">
+<div class="sec"><h2>বিজ্ঞাপন দিন</h2></div>
+<div class="card"><p>আপনার ব্যবসার বিজ্ঞাপন রক্তবন্ধুতে দিন — অ্যাপের খরচ চালাতে সাহায্য করুন।</p>
+<label>নাম / ব্যবসার নাম</label><input id="adName">
+<label>ইমেইল</label><input id="adEmail">
+<label>ফোন নম্বর</label><input id="adPhone">
+<label>বিস্তারিত</label><textarea id="adDetails" placeholder="কী বিজ্ঞাপন দিতে চান, লিখুন"></textarea>
+<button class="redbtn" onclick="sendAd()">পাঠান</button></div>
+</section>
+
+<!-- DONATE -->
+<section class="screen" id="s-donate">
+<div class="sec"><h2>ডোনেশন</h2></div>
+<div class="card"><p>রক্তবন্ধু সম্পূর্ণ ফ্রি চলে, কিন্তু সার্ভার ও খরচ আছে। অ্যাপ থেকে ডোনেশন করে পাশে দাঁড়ান।</p>
+<button class="redbtn" onclick="go('download')">অ্যাপে ডোনেশন করুন</button></div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="screen" id="s-download">
+<div class="sec"><h2>অ্যাপ ডাউনলোড</h2></div>
+<div class="card" style="text-align:center"><img src="logo.png" style="width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #e8b64c">
+<h3>রক্তবন্ধু - Rokto Bondhu</h3><p>অ্যাপ সম্পূর্ণ ফ্রি — ডোনার খোঁজা, জরুরি অনুরোধ, AI সহকারী সব এক অ্যাপে।</p>
+<a class="redbtn" href="https://github.com/Avelix-Master/rokto-bondhu/releases/download/v5.8/Rokto-Bondhu.apk">অ্যাপ ডাউনলোড করুন</a>
+<p style="margin-top:10px">ইনস্টলের সময় সতর্কতা এলে: More details → Install anyway</p></div>
+</section>
+</main>
+
+<nav class="bnav">
+<button id="n-home" class="on" onclick="go('home')"><span class="bi">🏠</span>হোম</button>
+<button id="n-donor" onclick="go('donor')"><span class="bi">🩸</span>ডোনার</button>
+<div class="plus"><span onclick="go('request')">+</span><b>অনুরোধ</b></div>
+<button id="n-chat" onclick="go('chat')"><span class="bi">💬</span>চ্যাট</button>
+<button id="n-profile" onclick="go('profile')"><span class="bi">👤</span>প্রোফাইল</button>
+</nav>
+</div>
 <script>
 const AGG={"কক্সবাজার": {"A+": 38, "A-": 2, "AB+": 17, "AB-": 1, "B+": 52, "O+": 62, "O-": 4, "B-": 2}, "কিশোরগঞ্জ": {"A+": 30, "AB+": 16, "B+": 46, "B-": 5, "O+": 42, "A-": 2}, "কুড়িগ্রাম": {"AB+": 8, "B+": 17, "B-": 2, "O+": 16, "O-": 3, "A+": 18, "A-": 2}, "কুমিল্লা": {"A+": 89, "A-": 6, "AB+": 32, "B+": 119, "B-": 10, "O+": 116, "AB-": 5, "O-": 6}, "কুষ্টিয়া": {"A+": 8, "A-": 2, "AB+": 5, "B+": 11, "B-": 3, "O+": 12, "AB-": 2}, "খাগড়াছড়ি": {"B+": 6, "A+": 6, "O+": 8, "AB+": 1}, "খুলনা": {"A+": 56, "A-": 13, "AB+": 109, "AB-": 6, "B+": 366, "B-": 29, "O+": 290, "O-": 2}, "গাইবান্ধা": {"AB-": 3, "B+": 25, "O+": 17, "A+": 19, "A-": 1, "AB+": 8, "O-": 1, "B-": 2}, "গাজীপুর": {"A+": 88, "AB+": 33, "AB-": 5, "B+": 65, "B-": 9, "O+": 113, "O-": 9, "A-": 6}, "গোপালগঞ্জ": {"A+": 27, "B+": 21, "O+": 26, "A-": 2, "AB+": 4, "B-": 1, "O-": 1}, "চট্টগ্রাম": {"A+": 499, "A-": 30, "AB+": 197, "AB-": 10, "B+": 533, "B-": 30, "O+": 624, "O-": 45}, "চাঁদপুর": {"A+": 31, "A-": 4, "AB+": 12, "B+": 40, "O+": 48, "O-": 2, "B-": 5}, "চাঁপাইনবাবগঞ্জ": {"A+": 4, "AB-": 1, "B+": 5, "O+": 3}, "চুয়াডাঙ্গা": {"B+": 3, "O+": 4, "A+": 7, "AB+": 1}, "জয়পুরহাট": {"B+": 21, "O+": 17, "A+": 14, "AB+": 4, "A-": 1}, "জামালপুর": {"A+": 24, "B+": 31, "B-": 1, "O+": 27, "O-": 3, "A-": 4, "AB+": 10, "AB-": 2}, "ঝালকাঠি": {"A+": 1, "AB+": 3, "B+": 5, "O+": 2}, "ঝিনাইদহ": {"A+": 3, "A-": 1, "AB-": 1, "B+": 6, "O+": 4, "AB+": 1}, "টাঙ্গাইল": {"A+": 34, "B+": 40, "O+": 30, "O-": 3, "B-": 4, "AB+": 8, "AB-": 1}, "ঠাকুরগাঁও": {"A+": 9, "AB+": 9, "AB-": 3, "B+": 19, "B-": 3, "O+": 24, "A-": 1}, "ঢাকা": {"A+": 810, "A-": 44, "AB+": 348, "AB-": 70, "B+": 1241, "B-": 112, "O+": 1189, "O-": 96}, "দিনাজপুর": {"A+": 31, "AB+": 8, "B+": 35, "B-": 5, "O+": 36, "A-": 1, "O-": 3, "AB-": 1}, "নওগাঁ": {"A+": 31, "AB+": 14, "B+": 41, "O+": 33, "AB-": 2, "B-": 2, "O-": 3, "A-": 1}, "নড়াইল": {"A+": 6, "AB+": 1, "B+": 2, "O+": 2, "AB-": 1}, "নরসিংদী": {"A+": 39, "AB+": 11, "AB-": 1, "B+": 43, "B-": 4, "O+": 34, "O-": 3}, "নাটোর": {"A+": 14, "AB+": 13, "B+": 24, "O+": 21}, "নারায়ণগঞ্জ": {"A+": 53, "AB+": 24, "B+": 79, "B-": 6, "O+": 98, "O-": 4, "A-": 5}, "নীলফামারী": {"A+": 17, "B+": 19, "B-": 1, "O+": 20, "O-": 1, "A-": 2, "AB+": 7, "AB-": 1}, "নেত্রকোণা": {"A+": 17, "AB+": 8, "B+": 23, "O+": 21, "B-": 1, "O-": 1, "AB-": 1}, "নোয়াখালী": {"A+": 231, "A-": 47, "AB+": 152, "AB-": 35, "B+": 243, "B-": 61, "O+": 261, "O-": 68}, "পঞ্চগড়": {"A+": 15, "AB+": 5, "AB-": 1, "B+": 13, "B-": 1, "O+": 14, "O-": 1}, "পটুয়াখালী": {"A+": 3, "A-": 1, "O+": 6, "B+": 1, "AB+": 2}, "পাবনা": {"A+": 32, "AB+": 14, "B+": 29, "B-": 3, "O+": 38, "A-": 3, "AB-": 1, "O-": 2}, "পিরোজপুর": {"AB+": 20, "O+": 67, "A+": 70, "B+": 51, "B-": 9, "AB-": 1, "O-": 8, "A-": 1}, "ফরিদপুর": {"A+": 13, "A-": 3, "B+": 16, "B-": 4, "O+": 19, "AB-": 1, "AB+": 3, "O-": 2}, "ফেনী": {"A+": 130, "A-": 5, "AB+": 57, "AB-": 3, "B+": 196, "B-": 6, "O+": 187, "O-": 22}, "বগুড়া": {"A+": 27, "A-": 3, "AB+": 10, "B+": 34, "O+": 39, "B-": 1, "AB-": 1}, "বরগুনা": {"AB+": 28, "O+": 88, "A+": 49, "AB-": 2, "B+": 64, "O-": 6, "B-": 2, "A-": 1}, "বরিশাল": {"A+": 153, "AB+": 61, "B+": 197, "O+": 222, "AB-": 3, "B-": 7, "A-": 15, "O-": 7}, "বাগেরহাট": {"A+": 4, "AB-": 1, "O+": 4, "O-": 1, "AB+": 2, "B+": 3, "B-": 1}, "বান্দরবান": {"O+": 8, "A+": 4, "B+": 4}, "ব্রাহ্মণবাড়িয়া": {"A+": 29, "AB+": 14, "B+": 42, "O+": 38, "O-": 2, "AB-": 2, "A-": 3, "B-": 1}, "ভোলা": {"A+": 3, "AB+": 3, "AB-": 1, "B+": 4, "O+": 1, "O-": 1}, "ময়মনসিংহ": {"A+": 59, "AB+": 21, "B+": 67, "B-": 3, "O+": 63, "O-": 6, "A-": 3}, "মাগুরা": {"A+": 2, "B+": 1, "AB+": 2, "O+": 2}, "মাদারীপুর": {"A+": 16, "AB+": 10, "AB-": 1, "B+": 38, "B-": 5, "O+": 27, "A-": 1}, "মানিকগঞ্জ": {"A+": 13, "B+": 14, "O+": 14, "AB+": 9, "O-": 1}, "মুন্সিগঞ্জ": {"A+": 13, "AB+": 7, "B+": 17, "B-": 5, "O+": 20, "O-": 2, "AB-": 1, "A-": 1}, "মেহেরপুর": {"AB+": 2, "A+": 1, "O+": 2}, "মৌলভীবাজার": {"A+": 16, "B+": 38, "O+": 28, "AB+": 13, "B-": 2, "O-": 2}, "যশোর": {"A+": 3, "AB+": 6, "B+": 9, "O+": 19, "O-": 2}, "রংপুর": {"A+": 37, "AB+": 13, "AB-": 4, "B+": 51, "B-": 4, "O+": 63, "O-": 1, "A-": 2}, "রাঙ্গামাটি": {"A+": 7, "O+": 7, "B+": 5, "AB+": 3, "O-": 2}, "রাজবাড়ী": {"A+": 11, "B+": 13, "O+": 14, "AB+": 2, "B-": 4, "O-": 1}, "রাজশাহী": {"A+": 38, "A-": 1, "AB+": 18, "AB-": 4, "B+": 68, "B-": 7, "O+": 61, "O-": 5}, "লক্ষ্মীপুর": {"A+": 17, "AB+": 8, "AB-": 2, "B+": 26, "O+": 36, "O-": 3, "B-": 1, "A-": 3}, "লালমনিরহাট": {"B+": 8, "A+": 11, "O+": 17, "O-": 1, "AB+": 2, "B-": 1}, "শরীয়তপুর": {"A+": 10, "B+": 19, "B-": 2, "O+": 22, "A-": 1, "AB-": 1}, "শেরপুর": {"A+": 14, "B+": 14, "O+": 21, "AB+": 7, "O-": 1}, "সাতক্ষীরা": {"A+": 4, "B+": 4, "B-": 1, "O+": 5, "AB-": 1}, "সিরাজগঞ্জ": {"A+": 22, "B+": 22, "B-": 1, "O+": 24, "AB+": 8, "O-": 4, "AB-": 1, "A-": 1}, "সিলেট": {"A+": 51, "A-": 2, "AB+": 22, "B+": 72, "B-": 7, "O+": 101, "O-": 5}, "সুনামগঞ্জ": {"A+": 17, "B+": 19, "O+": 15, "O-": 1, "AB+": 2, "B-": 1}, "হবিগঞ্জ": {"A+": 27, "A-": 3, "AB+": 14, "AB-": 1, "B+": 29, "O+": 27, "O-": 3, "B-": 1}},GROUPS=["A+","A-","B+","B-","O+","O-","AB+","AB-"];let sel="O+";
 const bn=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
 const total=g=>Object.values(AGG).reduce((s,c)=>s+(c[g]||0),0);
-function tiles(){document.getElementById('tiles').innerHTML=GROUPS.map(g=>`<div class="tile ${g==sel?'sel':''}" onclick="sel='${g}';tiles();result()"><div class="g">🩸 ${g}</div><span class="c">${bn(total(g))} জন</span></div>`).join('')}
-const ds=document.getElementById('district');ds.innerHTML='<option value="">সব জেলা</option>'+Object.keys(AGG).sort().map(d=>`<option>${d}</option>`).join('');
-ds.onchange=result;
-function result(){const d=ds.value,n=d?(AGG[d][sel]||0):total(sel);
+const drop=(letter)=>`<svg viewBox="0 0 100 120" width="44"><defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0566e"/><stop offset="1" stop-color="#a30d27"/></linearGradient></defs><path d="M50 4 C50 4 12 52 12 78 a38 38 0 0 0 76 0 C88 52 50 4 50 4Z" fill="url(#dg)"/><ellipse cx="36" cy="66" rx="9" ry="15" fill="#fff" opacity=".35" transform="rotate(-18 36 66)"/><text x="50" y="96" text-anchor="middle" font-size="34" font-weight="900" fill="#fff" font-family="sans-serif">${letter}</text></svg>`;
+function tilesHTML(){return GROUPS.map(g=>`<div class="tile ${g==sel?'sel':''}" onclick="sel='${g}';renderTiles();result()"><div class="dwrap">${drop(g[0]==='A'&&g[1]==='B'?'AB':g[0])}<span class="sign">${g.endsWith('+')?'+':'−'}</span></div><span class="cnt">${bn(total(g))} জন</span></div>`).join('')}
+function renderTiles(){tiles.innerHTML=tilesHTML();tiles2.innerHTML=tilesHTML()}
+const dOpts='<option value="">সব জেলা</option>'+Object.keys(AGG).sort().map(d=>`<option>${d}</option>`).join('');
+district.innerHTML=dOpts;rqDistrict.innerHTML=dOpts;district.onchange=result;
+function result(){const d=district.value,n=d?(AGG[d][sel]||0):total(sel);
 document.getElementById('result').textContent=(d?d+' জেলায় ':'সারাদেশে ')+sel+' গ্রুপের '+bn(n)+' জন ডোনার প্রস্তুত আছেন।'}
-tiles();result();
+renderTiles();result();
+/* screens */
+const NAV={home:'n-home',donor:'n-donor',chat:'n-chat',profile:'n-profile'};
+function go(s){document.querySelectorAll('.screen').forEach(e=>e.classList.remove('on'));
+document.getElementById('s-'+s).classList.add('on');
+document.querySelectorAll('.bnav button').forEach(b=>b.classList.remove('on'));
+if(NAV[s])document.getElementById(NAV[s]).classList.add('on');
+document.querySelector('main').scrollTop=0;location.hash=s}
+if(location.hash){const s=location.hash.slice(1);if(document.getElementById('s-'+s))go(s)}
+/* slides */
+const SLIDES=[
+["সতর্কবার্তা","প্রতারক থেকে সাবধান","রক্তের জন্য কেউ আগাম টাকা চাইলে টাকা দেবেন না, অ্যাপে রিপোর্ট করুন।"],
+["রক্ত করি দান","বাঁচাই একটি প্রাণ","এক ব্যাগ রক্তে বাঁচতে পারে একাধিক প্রাণ। আজই ডোনার হোন।"],
+["জরুরি মুহূর্তে","কাছের ডোনার খুঁজুন","৬৪ জেলায় প্রস্তুত ডোনার — সরাসরি কল করুন, সম্পূর্ণ ফ্রি।"],
+["মনে রাখুন","প্রকৃত ডোনার টাকা নেয় না","রক্তদান সম্পূর্ণ স্বেচ্ছায় ও বিনামূল্যে।"]];
+let si=0;
+function showSlide(){const t=SLIDES[si];
+slide.innerHTML=`<span class="tag">${t[0]}</span><h3>${t[1]}</h3><p>${t[2]}</p>
+<svg class="drop" viewBox="0 0 100 120"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0566e"/><stop offset="1" stop-color="#a30d27"/></linearGradient></defs><path d="M50 4 C50 4 12 52 12 78 a38 38 0 0 0 76 0 C88 52 50 4 50 4Z" fill="url(#sg)"/><ellipse cx="36" cy="66" rx="9" ry="15" fill="#fff" opacity=".4" transform="rotate(-18 36 66)"/></svg>
+<span class="mini" style="right:110px;top:20px;width:12px;height:12px"></span><span class="mini" style="right:16px;bottom:18px;width:16px;height:16px;opacity:.4"></span>`;
+dots.innerHTML=SLIDES.map((_,i)=>`<i class="${i==si?'on':''}"></i>`).join('')}
+showSlide();setInterval(()=>{si=(si+1)%SLIDES.length;showSlide()},4000);
+slide.onclick=()=>{si=(si+1)%SLIDES.length;showSlide()};
+/* chat */
+const ANS={"রক্ত কীভাবে খুঁজব?":"হোমে রক্তের গ্রুপ বাছুন, তারপর জেলা বেছে ডোনারকে সরাসরি কল করুন। না পেলে জরুরি অনুরোধ পোস্ট করুন।",
+"কে রক্ত দিতে পারবেন?":"বয়স ১৮–৬০, ওজন কমপক্ষে ৪৫ কেজি, শেষ দানের পর কমপক্ষে ৩ মাস গেলে সুস্থ মানুষ রক্ত দিতে পারবেন।",
+"প্রতারক থেকে বাঁচব কীভাবে?":"প্রকৃত ডোনার কখনো টাকা চায় না। কেউ আগাম টাকা চাইলে দেবেন না, অ্যাপে রিপোর্ট করুন।"};
+function ask(q){chatAns.innerHTML=`<div class="bubble" style="margin-left:auto;background:#f3d38a;border-radius:16px 16px 4px 16px">${q}</div><div class="bubble">${ANS[q]}</div>`}
+/* photocard */
 const DESIGNS=[["লাল সোনালি","#7a0c1d","#e8b64c"],["নেভি","#14213d","#e8b64c"],["সবুজ","#0b5136","#ffd9a8"],["কালো লাল","#111","#e5384f"],["বেগুনি","#3b1054","#e8b64c"],["সাদা লাল","#fff7f2","#c8102e"]];
-let design=0;document.getElementById('designs').innerHTML=DESIGNS.map((d,i)=>`<button onclick="design=${i};drawPC()">${d[0]}</button>`).join('');
+let design=0;
+function renderDesigns(){designs.innerHTML=DESIGNS.map((d,i)=>`<button class="${i==design?'sel':''}" onclick="design=${i};renderDesigns();drawPC()">${d[0]}</button>`).join('')}
 function drawPC(){const c=document.getElementById('pc'),x=c.getContext('2d'),[n,bg,ac]=DESIGNS[design];
 x.fillStyle=bg;x.fillRect(0,0,900,900);x.strokeStyle=ac;x.lineWidth=10;x.strokeRect(30,30,840,840);
 x.fillStyle=ac;x.textAlign='center';x.font='bold 54px sans-serif';x.fillText('রক্তবন্ধু - Rokto Bondhu',450,140);
-x.font='900 190px sans-serif';x.fillText(document.getElementById('pcGroup').value,450,420);
+x.font='900 190px sans-serif';x.fillText(pcGroup.value,450,420);
 x.fillStyle=bg==='#fff7f2'?'#33141a':'#fff';x.font='bold 64px sans-serif';
-x.fillText(document.getElementById('pcName').value||'রক্তদাতা',450,560);
-x.font='44px sans-serif';const cnt=document.getElementById('pcCount').value;
-x.fillText(cnt?bn(cnt)+' বার রক্ত দিয়েছি':'রক্ত করি দান, বাঁচাই একটি প্রাণ',450,650);
+x.fillText(pcName.value||'রক্তদাতা',450,560);x.font='44px sans-serif';
+x.fillText(pcCount.value?bn(pcCount.value)+' বার রক্ত দিয়েছি':'রক্ত করি দান, বাঁচাই একটি প্রাণ',450,650);
 x.font='36px sans-serif';x.fillText('roktobondhu.asf.run',450,800);
-document.getElementById('pcDl').href=c.toDataURL('image/png')}
-drawPC();
+pcDl.href=c.toDataURL('image/png')}
+renderDesigns();drawPC();
 function sendAd(){const b=encodeURIComponent('নাম: '+adName.value+'\nইমেইল: '+adEmail.value+'\nফোন: '+adPhone.value+'\nবিস্তারিত: '+adDetails.value);
 location.href='mailto:support@roktobondhu.asf.run?subject='+encodeURIComponent('বিজ্ঞাপন দিতে চাই')+'&body='+b}
 </script></body></html>
